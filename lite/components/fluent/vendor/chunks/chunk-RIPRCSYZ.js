@@ -1,0 +1,1 @@
+import{d as e,f as r}from"./chunk-Z4IG23E2.js";import{a as t}from"./chunk-LOFKO3JB.js";var c={subtle:"subtle"},a=e;var m=`${t.prefix}-link`;var o=class extends r{};export{c as a,a as b,m as c,o as d};

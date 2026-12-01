@@ -1,0 +1,5 @@
+import{c as o}from"./chunk-5KOF3C2M.js";import{a as s}from"./chunk-QTJD2FRA.js";import{a as l}from"./chunk-M5PVJA7W.js";import{a as d}from"./chunk-LNZ3VR75.js";import{a as r}from"./chunk-NACK6A26.js";import{f as i}from"./chunk-3O6CQ6V4.js";import{c as a}from"./chunk-YYJWUIYG.js";var t=class extends r{disabledChanged(e,n){this.setDisabledSideEffect(n)}constructor(){super(),this.elementInternals=this.attachInternals(),this.elementInternals.role="tab"}connectedCallback(){super.connectedCallback(),this.slot||="tab",this.role??="tab",this.setDisabledSideEffect(this.disabled),this.styles&&this.$fastController.removeStyles(this.styles),this.styles=a`
+      :host {
+        --textContent: '${this.textContent}';
+      }
+    `,this.$fastController.addStyles(this.styles),d(this)}setDisabledSideEffect(e){e?this.setAttribute("aria-disabled","true"):this.removeAttribute("aria-disabled"),this.tabIndex=e&&this.getAttribute("aria-selected")!=="true"?-1:0}};s([i({mode:"boolean"})],t.prototype,"disabled",void 0);l(t,o);export{t as a};

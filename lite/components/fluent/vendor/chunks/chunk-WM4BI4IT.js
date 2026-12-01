@@ -1,0 +1,1 @@
+import{a as r}from"./chunk-LOFKO3JB.js";import{a as e}from"./chunk-NACK6A26.js";var n=class extends e{};var i={none:"none",center:"center",contain:"contain",cover:"cover"},s={circular:"circular",rounded:"rounded",square:"square"},m=`${r.prefix}-image`;export{n as a,i as b,s as c,m as d};

@@ -1,1 +1,1 @@
-import{a}from"../../../../../chunks/chunk-V2VDJD5F.js";export{a as getLanguage};
+import{a}from"../../../../../chunks/chunk-PEY5W57Y.js";export{a as getLanguage};

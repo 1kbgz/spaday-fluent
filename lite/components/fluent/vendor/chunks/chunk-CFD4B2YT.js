@@ -1,0 +1,1 @@
+import{b as s}from"./chunk-DWGVMO26.js";var j=()=>null;function h(u){return u===void 0?j:s(u)?u:()=>u}function q(u,o,c){if(!s(o)&&!s(c)){let n=o??null,f=c??null;if(!s(u)){let r=u?n:f;return()=>r}return(r,b)=>u(r,b)?n:f}let w=s(u)?u:()=>u,z=h(o),F=h(c);return(n,f)=>w(n,f)?z(n,f):F(n,f)}export{q as a};
