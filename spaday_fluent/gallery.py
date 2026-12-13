@@ -418,7 +418,7 @@ overlays = _section(
                 id="activity-drawer",
                 position="end",
             )
-            help_text = FluentTooltip(anchor="help-button").text("About this view")
+            help_text = FluentTooltip(anchor="help-button", positioning="above").text("About this view")
             """,
         ),
         element(
@@ -432,7 +432,7 @@ overlays = _section(
                 position="end",
             ),
             fluent.FluentButton(id="gallery-help", appearance="subtle").text("Help"),
-            fluent.FluentTooltip(anchor="gallery-help").text("About this view"),
+            fluent.FluentTooltip(anchor="gallery-help", positioning="above").text("About this view"),
             class_="inline-preview",
         ),
     ),

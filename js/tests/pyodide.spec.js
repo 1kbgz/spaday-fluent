@@ -85,6 +85,14 @@ test("runs the component gallery in Pyodide", async ({ page }) => {
     "fluent-tooltip",
   ]);
   expect(rendered.count).toBe(42);
+  const owner = page.locator("fluent-dropdown").getByRole("combobox");
+  await expect(owner).toHaveAttribute("aria-expanded", "false");
+  await owner.click();
+  await expect(owner).toHaveAttribute("aria-expanded", "true");
+  await page.keyboard.press("Escape");
+  await expect(owner).toHaveAttribute("aria-expanded", "false");
+  await page.locator("#gallery-help").hover();
+  await expect(page.locator("fluent-tooltip")).toBeVisible();
   expect(rendered.unrendered).toEqual([]);
   await page.locator("fluent-button", { hasText: "Open dialog" }).click();
   await expect(page.getByRole("dialog")).toBeVisible();

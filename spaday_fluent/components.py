@@ -83,11 +83,6 @@ class FluentAccordionItem(Component):
             PropertySchema(name="expanded", kind="boolean", choices=(), default="false", description="Expands or collapses the item."),
             PropertySchema(name="disabled", kind="boolean", choices=(), default="false", description="Disables an accordion item"),
         ),
-        fields=(
-            PropertySchema(
-                name="markerPosition", kind="enum", choices=("start", "end"), default=None, description="Sets expand and collapsed icon position."
-            ),
-        ),
         events=(),
         slots=("start", "heading", "", "marker-expanded", "marker-collapsed"),
     )
@@ -231,15 +226,6 @@ class FluentButton(Component):
             PropertySchema(name="type", kind="enum", choices=("submit", "reset", "button"), default=None, description="The button type."),
             PropertySchema(name="value", kind="string", choices=(), default=None, description="The value attribute."),
         ),
-        fields=(
-            PropertySchema(
-                name="iconOnly",
-                kind="boolean",
-                choices=(),
-                default="false",
-                description="Indicates that the button should only display as an icon with no text content.",
-            ),
-        ),
         events=(),
         slots=("start", "end", ""),
     )
@@ -316,7 +302,7 @@ class FluentAnchorButton(Component):
                 name="size", kind="enum", choices=("small", "medium", "large"), default=None, description="The size the anchor button should have."
             ),
             PropertySchema(
-                name="icon-only", kind="boolean", choices=(), default="false", description="The anchor button has an icon only, no text content"
+                name="icon-only", kind="boolean", choices=(), default="false", description="The anchor button has an icon only, no text content."
             ),
             PropertySchema(name="download", kind="string", choices=(), default=None, description="Prompts the user to save the linked URL."),
             PropertySchema(name="href", kind="string", choices=(), default=None, description="The URL the hyperlink references."),
@@ -340,11 +326,6 @@ class FluentAnchorButton(Component):
                 name="target", kind="enum", choices=("_blank", "_self", "_parent", "_top"), default=None, description="The target attribute."
             ),
             PropertySchema(name="type", kind="string", choices=(), default=None, description="The type attribute."),
-        ),
-        fields=(
-            PropertySchema(
-                name="iconOnly", kind="boolean", choices=(), default="false", description="The anchor button has an icon only, no text content"
-            ),
         ),
         events=(),
         slots=("start", "end", ""),
@@ -398,23 +379,6 @@ class FluentAvatar(Component):
         class_name="FluentAvatar",
         summary="An Avatar Custom HTML Element.\nBased on BaseAvatar and includes style and layout specific attributes",
         props=(
-            PropertySchema(
-                name="active",
-                kind="enum",
-                choices=("active", "inactive"),
-                default=None,
-                description="Optional activity indicator\n* active: the avatar will be decorated according to activeAppearance\n* inactive: the avatar will be reduced in size and partially transparent\n* undefined: normal display",
-            ),
-            PropertySchema(
-                name="shape", kind="enum", choices=("circular", "square"), default=None, description="The avatar can have a circular or square shape."
-            ),
-            PropertySchema(
-                name="appearance",
-                kind="enum",
-                choices=("ring", "shadow", "ring-shadow"),
-                default=None,
-                description='The appearance when `active="active"`',
-            ),
             PropertySchema(
                 name="size",
                 kind="json",
@@ -502,6 +466,17 @@ class FluentAvatar(Component):
                 default=None,
                 description='Specify a string to be used instead of the name, to determine which color to use when color="colorful".\nUse this when a name is not available, but there is another unique identifier that can be used instead.',
             ),
+            PropertySchema(name="active", kind="enum", choices=("active", "inactive"), default=None, description="Optional activity indicator."),
+            PropertySchema(
+                name="shape", kind="enum", choices=("circular", "square"), default=None, description="The avatar can have a circular or square shape."
+            ),
+            PropertySchema(
+                name="appearance",
+                kind="enum",
+                choices=("ring", "shadow", "ring-shadow"),
+                default=None,
+                description='The appearance when `active="active"`.',
+            ),
             PropertySchema(
                 name="name",
                 kind="string",
@@ -561,9 +536,6 @@ class FluentAvatar(Component):
         self,
         *children: Child,
         key: str | None = None,
-        active: Literal["active", "inactive"] | None = None,
-        shape: Literal["circular", "square"] | None = None,
-        appearance: Literal["ring", "shadow", "ring-shadow"] | None = None,
         size: Any = None,
         color: Literal[
             "dark-red",
@@ -634,6 +606,9 @@ class FluentAvatar(Component):
             "anchor",
         ]
         | None = None,
+        active: Literal["active", "inactive"] | None = None,
+        shape: Literal["circular", "square"] | None = None,
+        appearance: Literal["ring", "shadow", "ring-shadow"] | None = None,
         name: str | None = None,
         initials: str | None = None,
         **props: Any,
@@ -642,12 +617,12 @@ class FluentAvatar(Component):
             *children,
             key=key,
             props={
-                "active": active,
-                "shape": shape,
-                "appearance": appearance,
                 "size": size,
                 "color": color,
                 "color-id": color_id,
+                "active": active,
+                "shape": shape,
+                "appearance": appearance,
                 "name": name,
                 "initials": initials,
             },
@@ -1080,15 +1055,28 @@ class FluentDivider(Component):
         class_name="FluentDivider",
         summary="A Divider Custom HTML Element.\nBased on BaseDivider and includes style and layout specific attributes",
         props=(
-            PropertySchema(name="align-content", kind="enum", choices=("start", "end", "center"), default=None, description=None),
-            PropertySchema(name="appearance", kind="enum", choices=("subtle", "brand", "strong"), default=None, description=None),
-            PropertySchema(name="inset", kind="boolean", choices=(), default=None, description=None),
+            PropertySchema(
+                name="align-content",
+                kind="enum",
+                choices=("start", "end", "center"),
+                default=None,
+                description="Determines the alignment of the content within the divider. Select from start or end. When not specified, the content will be aligned to the center.",
+            ),
+            PropertySchema(
+                name="appearance",
+                kind="enum",
+                choices=("subtle", "brand", "strong"),
+                default=None,
+                description="A divider can have one of the preset appearances. Select from strong, brand, subtle. When not specified, the divider has its default appearance.",
+            ),
+            PropertySchema(
+                name="inset", kind="boolean", choices=(), default="false", description="Adds padding to the beginning and end of the divider."
+            ),
             PropertySchema(name="role", kind="enum", choices=("separator", "presentation"), default=None, description="The role of the element."),
             PropertySchema(
                 name="orientation", kind="enum", choices=("horizontal", "vertical"), default=None, description="The orientation of the divider."
             ),
         ),
-        fields=(PropertySchema(name="alignContent", kind="enum", choices=("start", "end", "center"), default=None, description=None),),
         events=(),
         slots=(),
     )
@@ -1135,16 +1123,6 @@ class FluentDrawer(Component):
                 description="Determines whether the drawer should be displayed as modal, non-modal, or alert.",
             ),
             PropertySchema(
-                name="position", kind="enum", choices=("start", "end"), default=None, description="Sets the position of the drawer (start/end)."
-            ),
-            PropertySchema(
-                name="size",
-                kind="enum",
-                choices=("small", "medium", "large", "full"),
-                default=None,
-                description="Sets the size of the drawer (small/medium/large).",
-            ),
-            PropertySchema(
                 name="ariaDescribedby", kind="json", choices=(), default=None, description="The ID of the element that describes the drawer."
             ),
             PropertySchema(name="ariaLabelledby", kind="json", choices=(), default=None, description="The ID of the element that labels the drawer."),
@@ -1153,6 +1131,16 @@ class FluentDrawer(Component):
             ),
             PropertySchema(
                 name="aria-describedby", kind="string", choices=(), default=None, description="The ID of the element that describes the drawer."
+            ),
+            PropertySchema(
+                name="position", kind="enum", choices=("start", "end"), default=None, description="Sets the position of the drawer (start/end)."
+            ),
+            PropertySchema(
+                name="size",
+                kind="enum",
+                choices=("small", "medium", "large", "full"),
+                default=None,
+                description="Sets the size of the drawer (small/medium/large/full).",
             ),
         ),
         fields=(
@@ -1181,12 +1169,12 @@ class FluentDrawer(Component):
         *children: Child,
         key: str | None = None,
         type: Literal["inline", "modal", "non-modal"] | None = None,
-        position: Literal["start", "end"] | None = None,
-        size: Literal["small", "medium", "large", "full"] | None = None,
         ariaDescribedby: Any = None,
         ariaLabelledby: Any = None,
         aria_labelledby: str | None = None,
         aria_describedby: str | None = None,
+        position: Literal["start", "end"] | None = None,
+        size: Literal["small", "medium", "large", "full"] | None = None,
         **props: Any,
     ) -> None:
         super().__init__(
@@ -1194,12 +1182,12 @@ class FluentDrawer(Component):
             key=key,
             props={
                 "type": type,
-                "position": position,
-                "size": size,
                 "ariaDescribedby": ariaDescribedby,
                 "ariaLabelledby": ariaLabelledby,
                 "aria-labelledby": aria_labelledby,
                 "aria-describedby": aria_describedby,
+                "position": position,
+                "size": size,
             },
             **props,
         )
@@ -1264,9 +1252,9 @@ class FluentOption(Component):
                 default=None,
                 description="The text to display in the dropdown control when the option is selected.",
             ),
+            PropertySchema(name="active", kind="boolean", choices=(), default="false", description="Indicates that the option is active."),
         ),
         fields=(
-            PropertySchema(name="active", kind="boolean", choices=(), default="false", description="Indicates that the option is active."),
             PropertySchema(name="defaultSelected", kind="boolean", choices=(), default=None, description="The initial selected state of the option."),
             PropertySchema(
                 name="disabledAttribute", kind="boolean", choices=(), default=None, description="The initial disabled state of the option."
@@ -1307,6 +1295,7 @@ class FluentOption(Component):
         value: str | None = None,
         name: str | None = None,
         text: str | None = None,
+        active: bool | None = None,
         **props: Any,
     ) -> None:
         super().__init__(
@@ -1321,6 +1310,7 @@ class FluentOption(Component):
                 "value": value,
                 "name": name,
                 "text": text,
+                "active": active,
             },
             **props,
         )
@@ -1371,7 +1361,13 @@ class FluentDropdown(Component):
         class_name="FluentDropdown",
         summary="The Fluent Dropdown Element. Implements @microsoft/fast-foundation#BaseDropdown.",
         props=(
-            PropertySchema(name="appearance", kind="string", choices=(), default=None, description="The appearance of the dropdown."),
+            PropertySchema(
+                name="appearance",
+                kind="enum",
+                choices=("outline", "transparent", "filled-darker", "filled-lighter"),
+                default=None,
+                description="The appearance of the dropdown.",
+            ),
             PropertySchema(name="size", kind="enum", choices=("small", "medium", "large"), default=None, description="The size of the dropdown."),
             PropertySchema(
                 name="aria-labelledby", kind="string", choices=(), default=None, description="The `aria-labelledby` attribute value of the dropdown."
@@ -1380,7 +1376,7 @@ class FluentDropdown(Component):
             PropertySchema(
                 name="id", kind="string", choices=(), default=None, description="Sets the listbox ID to a unique value if one is not provided."
             ),
-            PropertySchema(name="value", kind="string", choices=(), default="", description="The value of the selected option."),
+            PropertySchema(name="value", kind="string", choices=(), default=None, description="The value of the selected option."),
             PropertySchema(
                 name="multiple",
                 kind="boolean",
@@ -1401,7 +1397,7 @@ class FluentDropdown(Component):
         self,
         *children: Child,
         key: str | None = None,
-        appearance: str | None = None,
+        appearance: Literal["outline", "transparent", "filled-darker", "filled-lighter"] | None = None,
         size: Literal["small", "medium", "large"] | None = None,
         aria_labelledby: str | None = None,
         disabled: bool | None = None,
@@ -1451,15 +1447,6 @@ class FluentField(Component):
                 description="The position of the label relative to the input.",
             ),
         ),
-        fields=(
-            PropertySchema(
-                name="labelPosition",
-                kind="enum",
-                choices=("above", "after", "before"),
-                default=None,
-                description="The position of the label relative to the input.",
-            ),
-        ),
         events=(),
         slots=("label", "input", "message"),
     )
@@ -1490,11 +1477,11 @@ class FluentImage(Component):
         class_name="FluentImage",
         summary="The base class used for constucting a fluent image custom element",
         props=(
-            PropertySchema(name="block", kind="boolean", choices=(), default=None, description="Image layout"),
-            PropertySchema(name="bordered", kind="boolean", choices=(), default=None, description="Image border"),
-            PropertySchema(name="shadow", kind="boolean", choices=(), default=None, description="Image shadow"),
-            PropertySchema(name="fit", kind="enum", choices=("none", "center", "contain", "cover"), default=None, description="Image fit"),
-            PropertySchema(name="shape", kind="enum", choices=("circular", "rounded", "square"), default=None, description="Image shape"),
+            PropertySchema(name="block", kind="boolean", choices=(), default="false", description="Image layout."),
+            PropertySchema(name="bordered", kind="boolean", choices=(), default="false", description="Image border."),
+            PropertySchema(name="shadow", kind="boolean", choices=(), default="false", description="Image shadow."),
+            PropertySchema(name="fit", kind="enum", choices=("none", "center", "contain", "cover"), default=None, description="Image fit."),
+            PropertySchema(name="shape", kind="enum", choices=("circular", "rounded", "square"), default=None, description="Image shape."),
         ),
         events=(),
         slots=("",),
@@ -1535,22 +1522,24 @@ class FluentLabel(Component):
         summary="The base class used for constructing a fluent-label custom element",
         props=(
             PropertySchema(
-                name="size", kind="enum", choices=("small", "medium", "large"), default=None, description="Specifies font size of a label"
-            ),
-            PropertySchema(name="weight", kind="enum", choices=("regular", "semibold"), default=None, description="Specifies font weight of a label"),
-            PropertySchema(
-                name="disabled",
-                kind="boolean",
-                choices=(),
-                default="false",
-                description="Specifies styles for label when associated input is disabled",
-            ),
-            PropertySchema(
                 name="required",
                 kind="boolean",
                 choices=(),
                 default="false",
                 description="Specifies styles for label when associated input is a required field",
+            ),
+            PropertySchema(
+                name="size", kind="enum", choices=("small", "medium", "large"), default=None, description="Specifies the font size of the label."
+            ),
+            PropertySchema(
+                name="weight", kind="enum", choices=("regular", "semibold"), default=None, description="Specifies the font weight of the label."
+            ),
+            PropertySchema(
+                name="disabled",
+                kind="boolean",
+                choices=(),
+                default="false",
+                description="Specifies styles for the label when its associated input is disabled.",
             ),
         ),
         events=(),
@@ -1561,20 +1550,20 @@ class FluentLabel(Component):
         self,
         *children: Child,
         key: str | None = None,
+        required: bool | None = None,
         size: Literal["small", "medium", "large"] | None = None,
         weight: Literal["regular", "semibold"] | None = None,
         disabled: bool | None = None,
-        required: bool | None = None,
         **props: Any,
     ) -> None:
         super().__init__(
             *children,
             key=key,
             props={
+                "required": required,
                 "size": size,
                 "weight": weight,
                 "disabled": disabled,
-                "required": required,
             },
             **props,
         )
@@ -1595,7 +1584,7 @@ class FluentLink(Component):
                 kind="boolean",
                 choices=(),
                 default="false",
-                description="The link is inline with text\nIn chromium browsers, if the link is contained within a semantic\ntext element (`h1`, `h2`, `h3`, `h4`, `h5`, `h6`, `p`) or `fluent-text`,\n`:host-context()` ensures inline links are styled appropriately.",
+                description="The link is inline with text. In chromium browsers, if the link is contained within a semantic text element (`h1`, `h2`, `h3`, `h4`, `h5`, `h6`, `p`) or `fluent-text`, `:host-context()` ensures inline links are styled appropriately.",
             ),
             PropertySchema(name="download", kind="string", choices=(), default=None, description="Prompts the user to save the linked URL."),
             PropertySchema(name="href", kind="string", choices=(), default=None, description="The URL the hyperlink references."),
@@ -1867,7 +1856,7 @@ class FluentMenu(Component):
                 default=None,
                 description="Determines if the menu open state should persist on click of menu item.",
             ),
-            PropertySchema(name="split", kind="boolean", choices=(), default=None, description="Determines if the menu is in split state."),
+            PropertySchema(name="split", kind="boolean", choices=(), default="false", description="Determines if the menu is in split state."),
         ),
         fields=(
             PropertySchema(name="openOnHover", kind="boolean", choices=(), default=None, description="Determines if the menu should open on hover."),
@@ -1991,26 +1980,9 @@ class FluentProgressBar(Component):
         summary="A Progress HTML Element.\nBased on BaseProgressBar and includes style and layout specific attributes",
         props=(
             PropertySchema(
-                name="thickness",
-                kind="enum",
-                choices=("medium", "large"),
-                default=None,
-                description="The thickness of the progress bar\n\nThe thickness of the progress bar\n\nHTML Attribute: `thickness`",
+                name="thickness", kind="enum", choices=("medium", "large"), default=None, description="The thickness of the progress bar."
             ),
-            PropertySchema(
-                name="shape",
-                kind="enum",
-                choices=("rounded", "square"),
-                default=None,
-                description="The shape of the progress bar\nThe shape of the progress bar\n\nHTML Attribute: `shape`",
-            ),
-            PropertySchema(
-                name="validation-state",
-                kind="enum",
-                choices=("success", "warning", "error"),
-                default=None,
-                description="The validation state of the progress bar\nThe validation state of the progress bar\n\nHTML Attribute: `validation-state`",
-            ),
+            PropertySchema(name="shape", kind="enum", choices=("rounded", "square"), default=None, description="The shape of the progress bar."),
             PropertySchema(
                 name="value",
                 kind="number",
@@ -2024,6 +1996,13 @@ class FluentProgressBar(Component):
             PropertySchema(
                 name="max", kind="number", choices=(), default=None, description="The maximum value\nThe maximum value\n\nHTML Attribute: `max`"
             ),
+            PropertySchema(
+                name="validation-state",
+                kind="enum",
+                choices=("success", "warning", "error"),
+                default=None,
+                description="The validation state of the progress bar.",
+            ),
         ),
         events=(),
         slots=(),
@@ -2035,10 +2014,10 @@ class FluentProgressBar(Component):
         key: str | None = None,
         thickness: Literal["medium", "large"] | None = None,
         shape: Literal["rounded", "square"] | None = None,
-        validation_state: Literal["success", "warning", "error"] | None = None,
         value: float | None = None,
         min: float | None = None,
         max: float | None = None,
+        validation_state: Literal["success", "warning", "error"] | None = None,
         **props: Any,
     ) -> None:
         super().__init__(
@@ -2047,10 +2026,10 @@ class FluentProgressBar(Component):
             props={
                 "thickness": thickness,
                 "shape": shape,
-                "validation-state": validation_state,
                 "value": value,
                 "min": min,
                 "max": max,
+                "validation-state": validation_state,
             },
             **props,
         )
@@ -2172,9 +2151,7 @@ class FluentRatingDisplay(Component):
                 default=None,
                 description="The color of the rating display icons.",
             ),
-            PropertySchema(
-                name="size", kind="enum", choices=("small", "medium", "large"), default="medium", description="The size of the component."
-            ),
+            PropertySchema(name="size", kind="enum", choices=("small", "medium", "large"), default=None, description="The size of the component."),
             PropertySchema(
                 name="compact", kind="boolean", choices=(), default="false", description="Renders a single filled icon with a label next to it."
             ),
@@ -2233,7 +2210,6 @@ class FluentSlider(Component):
         class_name="FluentSlider",
         summary="The base class used for constructing a fluent-slider custom element",
         props=(
-            PropertySchema(name="size", kind="enum", choices=("small", "medium"), default=None, description="The size of the slider"),
             PropertySchema(name="value", kind="string", choices=(), default=None, description="The initial value of the input."),
             PropertySchema(name="disabled", kind="boolean", choices=(), default="false", description="The element's disabled state."),
             PropertySchema(name="min", kind="string", choices=(), default="", description="The minimum allowed value."),
@@ -2245,6 +2221,7 @@ class FluentSlider(Component):
                 name="orientation", kind="enum", choices=("horizontal", "vertical"), default=None, description="The orientation of the slider."
             ),
             PropertySchema(name="mode", kind="enum", choices=("single-value",), default=None, description="The selection mode."),
+            PropertySchema(name="size", kind="enum", choices=("small", "medium"), default=None, description="The size of the slider."),
         ),
         fields=(
             PropertySchema(name="initialValue", kind="string", choices=(), default=None, description="The initial value of the input."),
@@ -2268,7 +2245,6 @@ class FluentSlider(Component):
         self,
         *children: Child,
         key: str | None = None,
-        size: Literal["small", "medium"] | None = None,
         value: str | None = None,
         disabled: bool | None = None,
         min: str | None = None,
@@ -2276,13 +2252,13 @@ class FluentSlider(Component):
         step: str | None = None,
         orientation: Literal["horizontal", "vertical"] | None = None,
         mode: Literal["single-value"] | None = None,
+        size: Literal["small", "medium"] | None = None,
         **props: Any,
     ) -> None:
         super().__init__(
             *children,
             key=key,
             props={
-                "size": size,
                 "value": value,
                 "disabled": disabled,
                 "min": min,
@@ -2290,6 +2266,7 @@ class FluentSlider(Component):
                 "step": step,
                 "orientation": orientation,
                 "mode": mode,
+                "size": size,
             },
             **props,
         )
@@ -2305,14 +2282,14 @@ class FluentSpinner(Component):
         summary="A Spinner Custom HTML Element.\nBased on BaseSpinner and includes style and layout specific attributes",
         props=(
             PropertySchema(
+                name="appearance", kind="enum", choices=("primary", "inverted"), default=None, description="The appearance of the spinner."
+            ),
+            PropertySchema(
                 name="size",
                 kind="enum",
                 choices=("small", "medium", "large", "extra-large", "tiny", "extra-small", "huge"),
                 default=None,
-                description="The size of the spinner",
-            ),
-            PropertySchema(
-                name="appearance", kind="enum", choices=("primary", "inverted"), default=None, description="The appearance of the spinner"
+                description="The size of the spinner.",
             ),
         ),
         events=(),
@@ -2323,16 +2300,16 @@ class FluentSpinner(Component):
         self,
         *children: Child,
         key: str | None = None,
-        size: Literal["small", "medium", "large", "extra-large", "tiny", "extra-small", "huge"] | None = None,
         appearance: Literal["primary", "inverted"] | None = None,
+        size: Literal["small", "medium", "large", "extra-large", "tiny", "extra-small", "huge"] | None = None,
         **props: Any,
     ) -> None:
         super().__init__(
             *children,
             key=key,
             props={
-                "size": size,
                 "appearance": appearance,
+                "size": size,
             },
             **props,
         )
@@ -2445,14 +2422,14 @@ class FluentTablist(Component):
                 kind="enum",
                 choices=("subtle", "transparent"),
                 default=None,
-                description="appearance\nThere are two modes of appearance: transparent and subtle.",
+                description="There are two modes of appearance: transparent and subtle.",
             ),
             PropertySchema(
                 name="size",
                 kind="enum",
                 choices=("small", "medium", "large"),
                 default=None,
-                description="size\ndefaults to medium.\nUsed to set the size of all the tab controls, which effects text size and margins. Three sizes: small, medium and large.",
+                description="Defaults to medium. Used to set the size of all the tab controls, which effects text size and margins. Three sizes: small, medium and large.",
             ),
             PropertySchema(
                 name="disabled",
@@ -2502,6 +2479,7 @@ class FluentTextarea(Component):
         class_name="FluentTextarea",
         summary="The Fluent TextArea Element.",
         props=(
+            PropertySchema(name="size", kind="enum", choices=("small", "medium", "large"), default=None, description="Sets the size of the control."),
             PropertySchema(
                 name="appearance",
                 kind="enum",
@@ -2516,7 +2494,6 @@ class FluentTextarea(Component):
                 default="false",
                 description="Indicates whether the textarea should be a block-level element.",
             ),
-            PropertySchema(name="size", kind="enum", choices=("small", "medium", "large"), default=None, description="Sets the size of the control."),
             PropertySchema(
                 name="autocomplete", kind="enum", choices=("on", "off"), default=None, description="Indicates the element's autocomplete state."
             ),
@@ -2535,13 +2512,6 @@ class FluentTextarea(Component):
                 description="Sets the name of the value directionality to be submitted with form data.",
             ),
             PropertySchema(name="disabled", kind="boolean", choices=(), default="false", description="Sets the element's disabled state."),
-            PropertySchema(
-                name="display-shadow",
-                kind="boolean",
-                choices=(),
-                default="false",
-                description="Indicates whether the element displays a box shadow. This only has effect when `appearance` is set to be `filled-darker` or `filled-lighter`.",
-            ),
             PropertySchema(name="form", kind="string", choices=(), default=None, description="The id of a form to associate the element to."),
             PropertySchema(
                 name="maxlength", kind="number", choices=(), default=None, description="The maximum number of characters a user can enter."
@@ -2572,18 +2542,25 @@ class FluentTextarea(Component):
             ),
             PropertySchema(name="required", kind="boolean", choices=(), default="false", description="The element's required attribute."),
             PropertySchema(
-                name="resize",
-                kind="enum",
-                choices=("none", "horizontal", "vertical", "both"),
-                default=None,
-                description="Indicates whether the element can be resized by end users.",
-            ),
-            PropertySchema(
                 name="spellcheck",
                 kind="boolean",
                 choices=(),
                 default="false",
                 description="Controls whether or not to enable spell checking for the input field, or if the default spell checking configuration should be used.",
+            ),
+            PropertySchema(
+                name="display-shadow",
+                kind="boolean",
+                choices=(),
+                default="false",
+                description="Indicates whether the element displays a box shadow. This only has effect when `appearance` is set to be `filled-darker` or `filled-lighter`.",
+            ),
+            PropertySchema(
+                name="resize",
+                kind="enum",
+                choices=("none", "horizontal", "vertical", "both"),
+                default=None,
+                description="Indicates whether the element can be resized by end users.",
             ),
         ),
         events=("change", "select"),
@@ -2594,14 +2571,13 @@ class FluentTextarea(Component):
         self,
         *children: Child,
         key: str | None = None,
+        size: Literal["small", "medium", "large"] | None = None,
         appearance: Literal["outline", "filled-darker", "filled-lighter"] | None = None,
         block: bool | None = None,
-        size: Literal["small", "medium", "large"] | None = None,
         autocomplete: Literal["on", "off"] | None = None,
         auto_resize: bool | None = None,
         dirname: str | None = None,
         disabled: bool | None = None,
-        display_shadow: bool | None = None,
         form: str | None = None,
         maxlength: float | None = None,
         minlength: float | None = None,
@@ -2609,22 +2585,22 @@ class FluentTextarea(Component):
         placeholder: str | None = None,
         readonly: bool | None = None,
         required: bool | None = None,
-        resize: Literal["none", "horizontal", "vertical", "both"] | None = None,
         spellcheck: bool | None = None,
+        display_shadow: bool | None = None,
+        resize: Literal["none", "horizontal", "vertical", "both"] | None = None,
         **props: Any,
     ) -> None:
         super().__init__(
             *children,
             key=key,
             props={
+                "size": size,
                 "appearance": appearance,
                 "block": block,
-                "size": size,
                 "autocomplete": autocomplete,
                 "auto-resize": auto_resize,
                 "dirname": dirname,
                 "disabled": disabled,
-                "display-shadow": display_shadow,
                 "form": form,
                 "maxlength": maxlength,
                 "minlength": minlength,
@@ -2632,8 +2608,9 @@ class FluentTextarea(Component):
                 "placeholder": placeholder,
                 "readonly": readonly,
                 "required": required,
-                "resize": resize,
                 "spellcheck": spellcheck,
+                "display-shadow": display_shadow,
+                "resize": resize,
             },
             **props,
         )
@@ -2729,11 +2706,6 @@ class FluentTextInput(Component):
                 description="Allows setting a type or mode of text.",
             ),
         ),
-        fields=(
-            PropertySchema(
-                name="controlSize", kind="enum", choices=("small", "medium", "large"), default=None, description="Sets the size of the control."
-            ),
-        ),
         events=("change", "select"),
         slots=("start", "end", ""),
     )
@@ -2807,25 +2779,25 @@ class FluentText(Component):
                 kind="boolean",
                 choices=(),
                 default="false",
-                description='The text will not wrap\nNOTE: In Fluent UI React v9 this is "wrap"\nBoolean attributes which default to true in HTML can\'t be switched off in the DOM',
+                description='The text will not wrap. In Fluent UI React v9 this is "wrap"; boolean attributes which default to true in HTML can\'t be switched off in the DOM.',
             ),
-            PropertySchema(name="truncate", kind="boolean", choices=(), default="false", description="The text truncates"),
-            PropertySchema(name="italic", kind="boolean", choices=(), default="false", description="The text style is italic"),
-            PropertySchema(name="underline", kind="boolean", choices=(), default="false", description="The text style is underline"),
-            PropertySchema(name="strikethrough", kind="boolean", choices=(), default="false", description="The text style is strikethrough"),
-            PropertySchema(name="block", kind="boolean", choices=(), default="false", description="An text can take up the width of its container."),
+            PropertySchema(name="truncate", kind="boolean", choices=(), default="false", description="The text truncates."),
+            PropertySchema(name="italic", kind="boolean", choices=(), default="false", description="The text style is italic."),
+            PropertySchema(name="underline", kind="boolean", choices=(), default="false", description="The text style is underlined."),
+            PropertySchema(name="strikethrough", kind="boolean", choices=(), default="false", description="The text style has a strikethrough."),
+            PropertySchema(name="block", kind="boolean", choices=(), default="false", description="The text can take up the width of its container."),
             PropertySchema(
                 name="size",
                 kind="enum",
                 choices=("100", "200", "300", "400", "500", "600", "700", "800", "900", "1000"),
                 default=None,
-                description="THe Text size",
+                description="The text size.",
             ),
-            PropertySchema(name="font", kind="enum", choices=("base", "numeric", "monospace"), default=None, description="THe Text font"),
+            PropertySchema(name="font", kind="enum", choices=("base", "numeric", "monospace"), default=None, description="The text font."),
             PropertySchema(
-                name="weight", kind="enum", choices=("medium", "regular", "semibold", "bold"), default=None, description="The Text weight"
+                name="weight", kind="enum", choices=("medium", "regular", "semibold", "bold"), default=None, description="The text weight."
             ),
-            PropertySchema(name="align", kind="enum", choices=("start", "end", "center", "justify"), default=None, description="The Text alignment"),
+            PropertySchema(name="align", kind="enum", choices=("start", "end", "center", "justify"), default=None, description="The text alignment."),
         ),
         events=(),
         slots=("",),
@@ -3007,18 +2979,18 @@ class FluentTooltip(Component):
                 name="positioning",
                 kind="enum",
                 choices=(
-                    "block-start span-inline-end",
-                    "block-start",
-                    "block-start span-inline-start",
-                    "block-end span-inline-end",
-                    "block-end",
-                    "block-end span-inline-start",
-                    "inline-start span-block-end",
-                    "inline-start",
-                    "inline-start span-block-start",
-                    "inline-end span-block-end",
-                    "inline-end",
-                    "inline-end span-block-start",
+                    "above",
+                    "after",
+                    "before",
+                    "above-start",
+                    "above-end",
+                    "below-start",
+                    "below",
+                    "below-end",
+                    "before-top",
+                    "before-bottom",
+                    "after-top",
+                    "after-bottom",
                 ),
                 default=None,
                 description="Set the positioning of the tooltip",
@@ -3044,18 +3016,18 @@ class FluentTooltip(Component):
         id: str | None = None,
         delay: float | None = None,
         positioning: Literal[
-            "block-start span-inline-end",
-            "block-start",
-            "block-start span-inline-start",
-            "block-end span-inline-end",
-            "block-end",
-            "block-end span-inline-start",
-            "inline-start span-block-end",
-            "inline-start",
-            "inline-start span-block-start",
-            "inline-end span-block-end",
-            "inline-end",
-            "inline-end span-block-start",
+            "above",
+            "after",
+            "before",
+            "above-start",
+            "above-end",
+            "below-start",
+            "below",
+            "below-end",
+            "before-top",
+            "before-bottom",
+            "after-top",
+            "after-bottom",
         ]
         | None = None,
         anchor: str | None = None,
