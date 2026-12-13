@@ -1,6 +1,6 @@
 {
-  "@fluentui/tokens": "1.0.0-alpha.24",
-  "@fluentui/web-components": "3.2.2",
+  "@fluentui/tokens": "1.0.0-alpha.25",
+  "@fluentui/web-components": "3.2.5",
   "@microsoft/fast-element": "3.1.4",
   "@microsoft/focusgroup-polyfill": "1.6.0"
 }
