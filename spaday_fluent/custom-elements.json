@@ -9,84 +9,6 @@
           "kind": "class",
           "description": "An Accordion Item Custom HTML Element.\nBased on BaseAccordionItem and includes style and layout specific attributes",
           "name": "AccordionItem",
-          "members": [
-            {
-              "kind": "field",
-              "name": "size",
-              "type": {
-                "text": "'small' | 'medium' | 'large' | 'extra-large' | undefined"
-              },
-              "privacy": "public",
-              "description": "Defines accordion header font size.",
-              "parsedType": {
-                "text": "'small' | 'medium' | 'large' | 'extra-large' | undefined"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "markerPosition",
-              "type": {
-                "text": "'start' | 'end' | undefined"
-              },
-              "privacy": "public",
-              "description": "Sets expand and collapsed icon position.",
-              "parsedType": {
-                "text": "'start' | 'end' | undefined"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "block",
-              "type": {
-                "text": "boolean"
-              },
-              "privacy": "public",
-              "default": "false",
-              "description": "Sets the width of the focus state."
-            },
-            {
-              "kind": "field",
-              "name": "headinglevel",
-              "type": {
-                "text": "1 | 2 | 3 | 4 | 5 | 6"
-              },
-              "privacy": "public",
-              "default": "2",
-              "description": "Configures the https://www.w3.org/TR/wai-aria-1.1/#aria-level | level of the\nheading element.",
-              "inheritedFrom": {
-                "name": "BaseAccordionItem",
-                "module": "src/accordion-item/accordion-item.base.ts"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "expanded",
-              "type": {
-                "text": "boolean"
-              },
-              "privacy": "public",
-              "default": "false",
-              "description": "Expands or collapses the item.",
-              "inheritedFrom": {
-                "name": "BaseAccordionItem",
-                "module": "src/accordion-item/accordion-item.base.ts"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "disabled",
-              "type": {
-                "text": "boolean"
-              },
-              "privacy": "public",
-              "default": "false",
-              "description": "Disables an accordion item",
-              "inheritedFrom": {
-                "name": "BaseAccordionItem",
-                "module": "src/accordion-item/accordion-item.base.ts"
-              }
-            }
-          ],
           "attributes": [
             {
               "name": "size",
@@ -94,7 +16,6 @@
                 "text": "'small' | 'medium' | 'large' | 'extra-large' | undefined"
               },
               "description": "Defines accordion header font size.",
-              "fieldName": "size",
               "parsedType": {
                 "text": "'small' | 'medium' | 'large' | 'extra-large' | undefined"
               }
@@ -105,7 +26,6 @@
                 "text": "'start' | 'end' | undefined"
               },
               "description": "Sets expand and collapsed icon position.",
-              "fieldName": "markerPosition",
               "parsedType": {
                 "text": "'start' | 'end' | undefined"
               }
@@ -116,8 +36,7 @@
                 "text": "boolean"
               },
               "default": "false",
-              "description": "Sets the width of the focus state.",
-              "fieldName": "block"
+              "description": "Sets the width of the focus state."
             },
             {
               "name": "heading-level",
@@ -227,6 +146,50 @@
             {
               "description": "The wrapper for the accordion item content",
               "name": "content",
+              "inheritedFrom": {
+                "name": "BaseAccordionItem",
+                "module": "src/accordion-item/accordion-item.base.ts"
+              }
+            }
+          ],
+          "members": [
+            {
+              "kind": "field",
+              "name": "headinglevel",
+              "type": {
+                "text": "1 | 2 | 3 | 4 | 5 | 6"
+              },
+              "privacy": "public",
+              "default": "2",
+              "description": "Configures the https://www.w3.org/TR/wai-aria-1.1/#aria-level | level of the\nheading element.",
+              "inheritedFrom": {
+                "name": "BaseAccordionItem",
+                "module": "src/accordion-item/accordion-item.base.ts"
+              }
+            },
+            {
+              "kind": "field",
+              "name": "expanded",
+              "type": {
+                "text": "boolean"
+              },
+              "privacy": "public",
+              "default": "false",
+              "description": "Expands or collapses the item.",
+              "inheritedFrom": {
+                "name": "BaseAccordionItem",
+                "module": "src/accordion-item/accordion-item.base.ts"
+              }
+            },
+            {
+              "kind": "field",
+              "name": "disabled",
+              "type": {
+                "text": "boolean"
+              },
+              "privacy": "public",
+              "default": "false",
+              "description": "Disables an accordion item",
               "inheritedFrom": {
                 "name": "BaseAccordionItem",
                 "module": "src/accordion-item/accordion-item.base.ts"
@@ -418,53 +381,228 @@
           "kind": "class",
           "description": "A Button Custom HTML Element.\nBased on BaseButton and includes style and layout specific attributes",
           "name": "Button",
-          "members": [
+          "attributes": [
             {
-              "kind": "field",
               "name": "appearance",
               "type": {
                 "text": "'primary' | 'outline' | 'subtle' | 'transparent' | undefined"
               },
-              "privacy": "public",
               "description": "Indicates the styled appearance of the button.",
               "parsedType": {
                 "text": "'primary' | 'outline' | 'subtle' | 'transparent' | undefined"
               }
             },
             {
-              "kind": "field",
               "name": "shape",
               "type": {
                 "text": "'circular' | 'rounded' | 'square' | undefined"
               },
-              "privacy": "public",
               "description": "The shape of the button.",
               "parsedType": {
                 "text": "'circular' | 'rounded' | 'square' | undefined"
               }
             },
             {
-              "kind": "field",
               "name": "size",
               "type": {
                 "text": "'small' | 'medium' | 'large' | undefined"
               },
-              "privacy": "public",
               "description": "The size of the button.",
               "parsedType": {
                 "text": "'small' | 'medium' | 'large' | undefined"
               }
             },
             {
-              "kind": "field",
-              "name": "iconOnly",
+              "name": "icon-only",
               "type": {
                 "text": "boolean"
               },
-              "privacy": "public",
               "default": "false",
               "description": "Indicates that the button should only display as an icon with no text content."
             },
+            {
+              "name": "disabled",
+              "type": {
+                "text": "boolean"
+              },
+              "description": "Sets the element's disabled state.",
+              "fieldName": "disabled",
+              "inheritedFrom": {
+                "name": "BaseButton",
+                "module": "src/button/button.base.ts"
+              }
+            },
+            {
+              "name": "disabled-focusable",
+              "type": {
+                "text": "boolean"
+              },
+              "default": "false",
+              "description": "Indicates that the button is focusable while disabled.",
+              "fieldName": "disabledFocusable",
+              "inheritedFrom": {
+                "name": "BaseButton",
+                "module": "src/button/button.base.ts"
+              }
+            },
+            {
+              "name": "formaction",
+              "type": {
+                "text": "string | undefined"
+              },
+              "description": "The URL that processes the form submission.",
+              "fieldName": "formAction",
+              "inheritedFrom": {
+                "name": "BaseButton",
+                "module": "src/button/button.base.ts"
+              }
+            },
+            {
+              "name": "form",
+              "type": {
+                "text": "string | undefined"
+              },
+              "description": "The id of a form to associate the element to.",
+              "fieldName": "formAttribute",
+              "inheritedFrom": {
+                "name": "BaseButton",
+                "module": "src/button/button.base.ts"
+              }
+            },
+            {
+              "name": "formenctype",
+              "type": {
+                "text": "string | undefined"
+              },
+              "description": "The encoding type for the form submission.",
+              "fieldName": "formEnctype",
+              "inheritedFrom": {
+                "name": "BaseButton",
+                "module": "src/button/button.base.ts"
+              }
+            },
+            {
+              "name": "formmethod",
+              "type": {
+                "text": "string | undefined"
+              },
+              "description": "The HTTP method that the browser uses to submit the form.",
+              "fieldName": "formMethod",
+              "inheritedFrom": {
+                "name": "BaseButton",
+                "module": "src/button/button.base.ts"
+              }
+            },
+            {
+              "name": "formnovalidate",
+              "type": {
+                "text": "boolean | undefined"
+              },
+              "description": "Indicates that the form will not be validated when submitted.",
+              "fieldName": "formNoValidate",
+              "inheritedFrom": {
+                "name": "BaseButton",
+                "module": "src/button/button.base.ts"
+              }
+            },
+            {
+              "name": "formtarget",
+              "type": {
+                "text": "'_blank' | '_self' | '_parent' | '_top' | undefined"
+              },
+              "description": "The target frame or window to open the form submission in.",
+              "fieldName": "formTarget",
+              "parsedType": {
+                "text": "'_blank' | '_self' | '_parent' | '_top' | undefined"
+              },
+              "inheritedFrom": {
+                "name": "BaseButton",
+                "module": "src/button/button.base.ts"
+              }
+            },
+            {
+              "name": "name",
+              "type": {
+                "text": "string | undefined"
+              },
+              "description": "The name of the element. This element's value will be surfaced during form submission under the provided name.",
+              "fieldName": "name",
+              "inheritedFrom": {
+                "name": "BaseButton",
+                "module": "src/button/button.base.ts"
+              }
+            },
+            {
+              "name": "type",
+              "type": {
+                "text": "'submit' | 'reset' | 'button'"
+              },
+              "description": "The button type.",
+              "fieldName": "type",
+              "parsedType": {
+                "text": "'submit' | 'reset' | 'button'"
+              },
+              "inheritedFrom": {
+                "name": "BaseButton",
+                "module": "src/button/button.base.ts"
+              }
+            },
+            {
+              "name": "value",
+              "type": {
+                "text": "string | undefined"
+              },
+              "description": "The value attribute.",
+              "fieldName": "value",
+              "inheritedFrom": {
+                "name": "BaseButton",
+                "module": "src/button/button.base.ts"
+              }
+            }
+          ],
+          "superclass": {
+            "name": "BaseButton",
+            "module": "/src/button/button.base.js"
+          },
+          "tagName": "fluent-button",
+          "customElement": true,
+          "slots": [
+            {
+              "description": "Content which can be provided before the button content",
+              "name": "start",
+              "inheritedFrom": {
+                "name": "BaseButton",
+                "module": "src/button/button.base.ts"
+              }
+            },
+            {
+              "description": "Content which can be provided after the button content",
+              "name": "end",
+              "inheritedFrom": {
+                "name": "BaseButton",
+                "module": "src/button/button.base.ts"
+              }
+            },
+            {
+              "description": "The default slot for button content",
+              "name": "",
+              "inheritedFrom": {
+                "name": "BaseButton",
+                "module": "src/button/button.base.ts"
+              }
+            }
+          ],
+          "cssParts": [
+            {
+              "description": "The button content container",
+              "name": "content",
+              "inheritedFrom": {
+                "name": "BaseButton",
+                "module": "src/button/button.base.ts"
+              }
+            }
+          ],
+          "members": [
             {
               "kind": "field",
               "name": "defaultSlottedContent",
@@ -739,231 +877,6 @@
               }
             }
           ],
-          "attributes": [
-            {
-              "name": "appearance",
-              "type": {
-                "text": "'primary' | 'outline' | 'subtle' | 'transparent' | undefined"
-              },
-              "description": "Indicates the styled appearance of the button.",
-              "fieldName": "appearance",
-              "parsedType": {
-                "text": "'primary' | 'outline' | 'subtle' | 'transparent' | undefined"
-              }
-            },
-            {
-              "name": "shape",
-              "type": {
-                "text": "'circular' | 'rounded' | 'square' | undefined"
-              },
-              "description": "The shape of the button.",
-              "fieldName": "shape",
-              "parsedType": {
-                "text": "'circular' | 'rounded' | 'square' | undefined"
-              }
-            },
-            {
-              "name": "size",
-              "type": {
-                "text": "'small' | 'medium' | 'large' | undefined"
-              },
-              "description": "The size of the button.",
-              "fieldName": "size",
-              "parsedType": {
-                "text": "'small' | 'medium' | 'large' | undefined"
-              }
-            },
-            {
-              "name": "icon-only",
-              "type": {
-                "text": "boolean"
-              },
-              "default": "false",
-              "description": "Indicates that the button should only display as an icon with no text content.",
-              "fieldName": "iconOnly"
-            },
-            {
-              "name": "disabled",
-              "type": {
-                "text": "boolean"
-              },
-              "description": "Sets the element's disabled state.",
-              "fieldName": "disabled",
-              "inheritedFrom": {
-                "name": "BaseButton",
-                "module": "src/button/button.base.ts"
-              }
-            },
-            {
-              "name": "disabled-focusable",
-              "type": {
-                "text": "boolean"
-              },
-              "default": "false",
-              "description": "Indicates that the button is focusable while disabled.",
-              "fieldName": "disabledFocusable",
-              "inheritedFrom": {
-                "name": "BaseButton",
-                "module": "src/button/button.base.ts"
-              }
-            },
-            {
-              "name": "formaction",
-              "type": {
-                "text": "string | undefined"
-              },
-              "description": "The URL that processes the form submission.",
-              "fieldName": "formAction",
-              "inheritedFrom": {
-                "name": "BaseButton",
-                "module": "src/button/button.base.ts"
-              }
-            },
-            {
-              "name": "form",
-              "type": {
-                "text": "string | undefined"
-              },
-              "description": "The id of a form to associate the element to.",
-              "fieldName": "formAttribute",
-              "inheritedFrom": {
-                "name": "BaseButton",
-                "module": "src/button/button.base.ts"
-              }
-            },
-            {
-              "name": "formenctype",
-              "type": {
-                "text": "string | undefined"
-              },
-              "description": "The encoding type for the form submission.",
-              "fieldName": "formEnctype",
-              "inheritedFrom": {
-                "name": "BaseButton",
-                "module": "src/button/button.base.ts"
-              }
-            },
-            {
-              "name": "formmethod",
-              "type": {
-                "text": "string | undefined"
-              },
-              "description": "The HTTP method that the browser uses to submit the form.",
-              "fieldName": "formMethod",
-              "inheritedFrom": {
-                "name": "BaseButton",
-                "module": "src/button/button.base.ts"
-              }
-            },
-            {
-              "name": "formnovalidate",
-              "type": {
-                "text": "boolean | undefined"
-              },
-              "description": "Indicates that the form will not be validated when submitted.",
-              "fieldName": "formNoValidate",
-              "inheritedFrom": {
-                "name": "BaseButton",
-                "module": "src/button/button.base.ts"
-              }
-            },
-            {
-              "name": "formtarget",
-              "type": {
-                "text": "'_blank' | '_self' | '_parent' | '_top' | undefined"
-              },
-              "description": "The target frame or window to open the form submission in.",
-              "fieldName": "formTarget",
-              "parsedType": {
-                "text": "'_blank' | '_self' | '_parent' | '_top' | undefined"
-              },
-              "inheritedFrom": {
-                "name": "BaseButton",
-                "module": "src/button/button.base.ts"
-              }
-            },
-            {
-              "name": "name",
-              "type": {
-                "text": "string | undefined"
-              },
-              "description": "The name of the element. This element's value will be surfaced during form submission under the provided name.",
-              "fieldName": "name",
-              "inheritedFrom": {
-                "name": "BaseButton",
-                "module": "src/button/button.base.ts"
-              }
-            },
-            {
-              "name": "type",
-              "type": {
-                "text": "'submit' | 'reset' | 'button'"
-              },
-              "description": "The button type.",
-              "fieldName": "type",
-              "parsedType": {
-                "text": "'submit' | 'reset' | 'button'"
-              },
-              "inheritedFrom": {
-                "name": "BaseButton",
-                "module": "src/button/button.base.ts"
-              }
-            },
-            {
-              "name": "value",
-              "type": {
-                "text": "string | undefined"
-              },
-              "description": "The value attribute.",
-              "fieldName": "value",
-              "inheritedFrom": {
-                "name": "BaseButton",
-                "module": "src/button/button.base.ts"
-              }
-            }
-          ],
-          "superclass": {
-            "name": "BaseButton",
-            "module": "/src/button/button.base.js"
-          },
-          "tagName": "fluent-button",
-          "customElement": true,
-          "slots": [
-            {
-              "description": "Content which can be provided before the button content",
-              "name": "start",
-              "inheritedFrom": {
-                "name": "BaseButton",
-                "module": "src/button/button.base.ts"
-              }
-            },
-            {
-              "description": "Content which can be provided after the button content",
-              "name": "end",
-              "inheritedFrom": {
-                "name": "BaseButton",
-                "module": "src/button/button.base.ts"
-              }
-            },
-            {
-              "description": "The default slot for button content",
-              "name": "",
-              "inheritedFrom": {
-                "name": "BaseButton",
-                "module": "src/button/button.base.ts"
-              }
-            }
-          ],
-          "cssParts": [
-            {
-              "description": "The button content container",
-              "name": "content",
-              "inheritedFrom": {
-                "name": "BaseButton",
-                "module": "src/button/button.base.ts"
-              }
-            }
-          ],
           "modulePath": "./dist/esm/button/button.js",
           "definitionPath": "./dist/esm/button/define.js",
           "cssProperties": [],
@@ -980,141 +893,196 @@
           "kind": "class",
           "description": "An Anchor Custom HTML Element.\nBased on BaseAnchor and includes style and layout specific attributes",
           "name": "AnchorButton",
-          "members": [
+          "attributes": [
             {
-              "kind": "field",
               "name": "appearance",
               "type": {
-                "text": "'primary' | 'outline' | 'subtle' | 'transparent' | undefined | undefined"
+                "text": "'primary' | 'outline' | 'subtle' | 'transparent' | undefined"
               },
-              "privacy": "public",
               "description": "The appearance the anchor button should have.",
               "parsedType": {
-                "text": "'primary' | 'outline' | 'subtle' | 'transparent' | undefined | undefined"
+                "text": "'primary' | 'outline' | 'subtle' | 'transparent' | undefined"
               }
             },
             {
-              "kind": "method",
-              "name": "appearanceChanged",
-              "privacy": "public",
-              "parameters": [
-                {
-                  "name": "prev",
-                  "type": {
-                    "text": "AnchorButtonAppearance | undefined"
-                  },
-                  "description": "the previous state"
-                },
-                {
-                  "name": "next",
-                  "type": {
-                    "text": "AnchorButtonAppearance | undefined"
-                  },
-                  "description": "the next state"
-                }
-              ],
-              "description": "Handles changes to appearance attribute custom states"
-            },
-            {
-              "kind": "field",
               "name": "shape",
               "type": {
-                "text": "'circular' | 'rounded' | 'square' | undefined | undefined"
+                "text": "'circular' | 'rounded' | 'square' | undefined"
               },
-              "privacy": "public",
               "description": "The shape the anchor button should have.",
               "parsedType": {
-                "text": "'circular' | 'rounded' | 'square' | undefined | undefined"
+                "text": "'circular' | 'rounded' | 'square' | undefined"
               }
             },
             {
-              "kind": "method",
-              "name": "shapeChanged",
-              "privacy": "public",
-              "parameters": [
-                {
-                  "name": "prev",
-                  "type": {
-                    "text": "AnchorButtonShape | undefined"
-                  },
-                  "description": "the previous state"
-                },
-                {
-                  "name": "next",
-                  "type": {
-                    "text": "AnchorButtonShape | undefined"
-                  },
-                  "description": "the next state"
-                }
-              ],
-              "description": "Handles changes to shape attribute custom states"
-            },
-            {
-              "kind": "field",
               "name": "size",
               "type": {
                 "text": "'small' | 'medium' | 'large' | undefined"
               },
-              "privacy": "public",
               "description": "The size the anchor button should have.",
               "parsedType": {
                 "text": "'small' | 'medium' | 'large' | undefined"
               }
             },
             {
-              "kind": "method",
-              "name": "sizeChanged",
-              "privacy": "public",
-              "parameters": [
-                {
-                  "name": "prev",
-                  "type": {
-                    "text": "AnchorButtonSize | undefined"
-                  },
-                  "description": "the previous state"
-                },
-                {
-                  "name": "next",
-                  "type": {
-                    "text": "AnchorButtonSize | undefined"
-                  },
-                  "description": "the next state"
-                }
-              ],
-              "description": "Handles changes to size attribute custom states"
-            },
-            {
-              "kind": "field",
-              "name": "iconOnly",
+              "name": "icon-only",
               "type": {
                 "text": "boolean"
               },
-              "privacy": "public",
               "default": "false",
-              "description": "The anchor button has an icon only, no text content"
+              "description": "The anchor button has an icon only, no text content."
             },
             {
-              "kind": "method",
-              "name": "iconOnlyChanged",
-              "privacy": "public",
-              "parameters": [
-                {
-                  "name": "prev",
-                  "type": {
-                    "text": "boolean"
-                  },
-                  "description": "the previous state"
-                },
-                {
-                  "name": "next",
-                  "type": {
-                    "text": "boolean"
-                  },
-                  "description": "the next state"
-                }
-              ],
-              "description": "Handles changes to icon only custom states"
+              "name": "download",
+              "type": {
+                "text": "string | undefined"
+              },
+              "description": "Prompts the user to save the linked URL.",
+              "fieldName": "download",
+              "inheritedFrom": {
+                "name": "BaseAnchor",
+                "module": "src/anchor-button/anchor-button.base.ts"
+              }
             },
+            {
+              "name": "href",
+              "type": {
+                "text": "string | undefined"
+              },
+              "description": "The URL the hyperlink references.",
+              "fieldName": "href",
+              "inheritedFrom": {
+                "name": "BaseAnchor",
+                "module": "src/anchor-button/anchor-button.base.ts"
+              }
+            },
+            {
+              "name": "hreflang",
+              "type": {
+                "text": "string | undefined"
+              },
+              "description": "Hints at the language of the referenced resource.",
+              "fieldName": "hreflang",
+              "inheritedFrom": {
+                "name": "BaseAnchor",
+                "module": "src/anchor-button/anchor-button.base.ts"
+              }
+            },
+            {
+              "name": "ping",
+              "type": {
+                "text": "string | undefined"
+              },
+              "description": "The ping attribute.",
+              "fieldName": "ping",
+              "inheritedFrom": {
+                "name": "BaseAnchor",
+                "module": "src/anchor-button/anchor-button.base.ts"
+              }
+            },
+            {
+              "name": "referrerpolicy",
+              "type": {
+                "text": "string | undefined"
+              },
+              "description": "The referrerpolicy attribute.\nSee The https://developer.mozilla.org/docs/Web/HTML/Element/a#referrerpolicy | `referrerpolicy` attribute",
+              "fieldName": "referrerpolicy",
+              "inheritedFrom": {
+                "name": "BaseAnchor",
+                "module": "src/anchor-button/anchor-button.base.ts"
+              }
+            },
+            {
+              "name": "rel",
+              "type": {
+                "text": "string"
+              },
+              "description": "The rel attribute.\nSee The https://developer.mozilla.org/docs/Web/HTML/Element/a#rel | `rel` attribute",
+              "fieldName": "rel",
+              "inheritedFrom": {
+                "name": "BaseAnchor",
+                "module": "src/anchor-button/anchor-button.base.ts"
+              }
+            },
+            {
+              "name": "target",
+              "type": {
+                "text": "'_blank' | '_self' | '_parent' | '_top' | undefined"
+              },
+              "description": "The target attribute.",
+              "fieldName": "target",
+              "parsedType": {
+                "text": "'_blank' | '_self' | '_parent' | '_top' | undefined"
+              },
+              "inheritedFrom": {
+                "name": "BaseAnchor",
+                "module": "src/anchor-button/anchor-button.base.ts"
+              }
+            },
+            {
+              "name": "type",
+              "type": {
+                "text": "string | undefined"
+              },
+              "description": "The type attribute.",
+              "fieldName": "type",
+              "inheritedFrom": {
+                "name": "BaseAnchor",
+                "module": "src/anchor-button/anchor-button.base.ts"
+              }
+            }
+          ],
+          "superclass": {
+            "name": "BaseAnchor",
+            "module": "/src/anchor-button/anchor-button.base.js"
+          },
+          "tagName": "fluent-anchor-button",
+          "customElement": true,
+          "slots": [
+            {
+              "description": "Content which can be provided before the anchor content",
+              "name": "start",
+              "inheritedFrom": {
+                "name": "BaseAnchor",
+                "module": "src/anchor-button/anchor-button.base.ts"
+              }
+            },
+            {
+              "description": "Content which can be provided after the anchor content",
+              "name": "end",
+              "inheritedFrom": {
+                "name": "BaseAnchor",
+                "module": "src/anchor-button/anchor-button.base.ts"
+              }
+            },
+            {
+              "description": "The default slot for anchor content",
+              "name": "",
+              "inheritedFrom": {
+                "name": "BaseAnchor",
+                "module": "src/anchor-button/anchor-button.base.ts"
+              }
+            }
+          ],
+          "cssParts": [
+            {
+              "description": "The anchor element",
+              "name": "control",
+              "inheritedFrom": {
+                "name": "BaseAnchor",
+                "module": "src/anchor-button/anchor-button.base.ts"
+              }
+            },
+            {
+              "description": "The element wrapping anchor content",
+              "name": "content",
+              "inheritedFrom": {
+                "name": "BaseAnchor",
+                "module": "src/anchor-button/anchor-button.base.ts"
+              }
+            }
+          ],
+          "members": [
             {
               "kind": "field",
               "name": "download",
@@ -1273,199 +1241,6 @@
               }
             }
           ],
-          "attributes": [
-            {
-              "name": "appearance",
-              "type": {
-                "text": "'primary' | 'outline' | 'subtle' | 'transparent' | undefined | undefined"
-              },
-              "description": "The appearance the anchor button should have.",
-              "fieldName": "appearance",
-              "parsedType": {
-                "text": "'primary' | 'outline' | 'subtle' | 'transparent' | undefined | undefined"
-              }
-            },
-            {
-              "name": "shape",
-              "type": {
-                "text": "'circular' | 'rounded' | 'square' | undefined | undefined"
-              },
-              "description": "The shape the anchor button should have.",
-              "fieldName": "shape",
-              "parsedType": {
-                "text": "'circular' | 'rounded' | 'square' | undefined | undefined"
-              }
-            },
-            {
-              "name": "size",
-              "type": {
-                "text": "'small' | 'medium' | 'large' | undefined"
-              },
-              "description": "The size the anchor button should have.",
-              "fieldName": "size",
-              "parsedType": {
-                "text": "'small' | 'medium' | 'large' | undefined"
-              }
-            },
-            {
-              "name": "icon-only",
-              "type": {
-                "text": "boolean"
-              },
-              "default": "false",
-              "description": "The anchor button has an icon only, no text content",
-              "fieldName": "iconOnly"
-            },
-            {
-              "name": "download",
-              "type": {
-                "text": "string | undefined"
-              },
-              "description": "Prompts the user to save the linked URL.",
-              "fieldName": "download",
-              "inheritedFrom": {
-                "name": "BaseAnchor",
-                "module": "src/anchor-button/anchor-button.base.ts"
-              }
-            },
-            {
-              "name": "href",
-              "type": {
-                "text": "string | undefined"
-              },
-              "description": "The URL the hyperlink references.",
-              "fieldName": "href",
-              "inheritedFrom": {
-                "name": "BaseAnchor",
-                "module": "src/anchor-button/anchor-button.base.ts"
-              }
-            },
-            {
-              "name": "hreflang",
-              "type": {
-                "text": "string | undefined"
-              },
-              "description": "Hints at the language of the referenced resource.",
-              "fieldName": "hreflang",
-              "inheritedFrom": {
-                "name": "BaseAnchor",
-                "module": "src/anchor-button/anchor-button.base.ts"
-              }
-            },
-            {
-              "name": "ping",
-              "type": {
-                "text": "string | undefined"
-              },
-              "description": "The ping attribute.",
-              "fieldName": "ping",
-              "inheritedFrom": {
-                "name": "BaseAnchor",
-                "module": "src/anchor-button/anchor-button.base.ts"
-              }
-            },
-            {
-              "name": "referrerpolicy",
-              "type": {
-                "text": "string | undefined"
-              },
-              "description": "The referrerpolicy attribute.\nSee The https://developer.mozilla.org/docs/Web/HTML/Element/a#referrerpolicy | `referrerpolicy` attribute",
-              "fieldName": "referrerpolicy",
-              "inheritedFrom": {
-                "name": "BaseAnchor",
-                "module": "src/anchor-button/anchor-button.base.ts"
-              }
-            },
-            {
-              "name": "rel",
-              "type": {
-                "text": "string"
-              },
-              "description": "The rel attribute.\nSee The https://developer.mozilla.org/docs/Web/HTML/Element/a#rel | `rel` attribute",
-              "fieldName": "rel",
-              "inheritedFrom": {
-                "name": "BaseAnchor",
-                "module": "src/anchor-button/anchor-button.base.ts"
-              }
-            },
-            {
-              "name": "target",
-              "type": {
-                "text": "'_blank' | '_self' | '_parent' | '_top' | undefined"
-              },
-              "description": "The target attribute.",
-              "fieldName": "target",
-              "parsedType": {
-                "text": "'_blank' | '_self' | '_parent' | '_top' | undefined"
-              },
-              "inheritedFrom": {
-                "name": "BaseAnchor",
-                "module": "src/anchor-button/anchor-button.base.ts"
-              }
-            },
-            {
-              "name": "type",
-              "type": {
-                "text": "string | undefined"
-              },
-              "description": "The type attribute.",
-              "fieldName": "type",
-              "inheritedFrom": {
-                "name": "BaseAnchor",
-                "module": "src/anchor-button/anchor-button.base.ts"
-              }
-            }
-          ],
-          "superclass": {
-            "name": "BaseAnchor",
-            "module": "/src/anchor-button/anchor-button.base.js"
-          },
-          "tagName": "fluent-anchor-button",
-          "customElement": true,
-          "slots": [
-            {
-              "description": "Content which can be provided before the anchor content",
-              "name": "start",
-              "inheritedFrom": {
-                "name": "BaseAnchor",
-                "module": "src/anchor-button/anchor-button.base.ts"
-              }
-            },
-            {
-              "description": "Content which can be provided after the anchor content",
-              "name": "end",
-              "inheritedFrom": {
-                "name": "BaseAnchor",
-                "module": "src/anchor-button/anchor-button.base.ts"
-              }
-            },
-            {
-              "description": "The default slot for anchor content",
-              "name": "",
-              "inheritedFrom": {
-                "name": "BaseAnchor",
-                "module": "src/anchor-button/anchor-button.base.ts"
-              }
-            }
-          ],
-          "cssParts": [
-            {
-              "description": "The anchor element",
-              "name": "control",
-              "inheritedFrom": {
-                "name": "BaseAnchor",
-                "module": "src/anchor-button/anchor-button.base.ts"
-              }
-            },
-            {
-              "description": "The element wrapping anchor content",
-              "name": "content",
-              "inheritedFrom": {
-                "name": "BaseAnchor",
-                "module": "src/anchor-button/anchor-button.base.ts"
-              }
-            }
-          ],
           "modulePath": "./dist/esm/anchor-button/anchor-button.js",
           "definitionPath": "./dist/esm/anchor-button/define.js",
           "cssProperties": [],
@@ -1489,42 +1264,6 @@
             }
           ],
           "members": [
-            {
-              "kind": "field",
-              "name": "active",
-              "type": {
-                "text": "'active' | 'inactive' | undefined | undefined"
-              },
-              "privacy": "public",
-              "description": "Optional activity indicator\n* active: the avatar will be decorated according to activeAppearance\n* inactive: the avatar will be reduced in size and partially transparent\n* undefined: normal display",
-              "parsedType": {
-                "text": "'active' | 'inactive' | undefined | undefined"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "shape",
-              "type": {
-                "text": "'circular' | 'square' | undefined | undefined"
-              },
-              "privacy": "public",
-              "description": "The avatar can have a circular or square shape.",
-              "parsedType": {
-                "text": "'circular' | 'square' | undefined | undefined"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "appearance",
-              "type": {
-                "text": "'ring' | 'shadow' | 'ring-shadow' | undefined | undefined"
-              },
-              "privacy": "public",
-              "description": "The appearance when `active=\"active\"`",
-              "parsedType": {
-                "text": "'ring' | 'shadow' | 'ring-shadow' | undefined | undefined"
-              }
-            },
             {
               "kind": "field",
               "name": "size",
@@ -1621,39 +1360,6 @@
           ],
           "attributes": [
             {
-              "name": "active",
-              "type": {
-                "text": "'active' | 'inactive' | undefined | undefined"
-              },
-              "description": "Optional activity indicator\n* active: the avatar will be decorated according to activeAppearance\n* inactive: the avatar will be reduced in size and partially transparent\n* undefined: normal display",
-              "fieldName": "active",
-              "parsedType": {
-                "text": "'active' | 'inactive' | undefined | undefined"
-              }
-            },
-            {
-              "name": "shape",
-              "type": {
-                "text": "'circular' | 'square' | undefined | undefined"
-              },
-              "description": "The avatar can have a circular or square shape.",
-              "fieldName": "shape",
-              "parsedType": {
-                "text": "'circular' | 'square' | undefined | undefined"
-              }
-            },
-            {
-              "name": "appearance",
-              "type": {
-                "text": "'ring' | 'shadow' | 'ring-shadow' | undefined | undefined"
-              },
-              "description": "The appearance when `active=\"active\"`",
-              "fieldName": "appearance",
-              "parsedType": {
-                "text": "'ring' | 'shadow' | 'ring-shadow' | undefined | undefined"
-              }
-            },
-            {
               "name": "size",
               "type": {
                 "text": "16 | 20 | 24 | 28 | 32 | 36 | 40 | 48 | 56 | 64 | 72 | 96 | 120 | 128 | undefined | undefined"
@@ -1684,6 +1390,36 @@
               "fieldName": "colorId",
               "parsedType": {
                 "text": "'dark-red' | 'cranberry' | 'red' | 'pumpkin' | 'peach' | 'marigold' | 'gold' | 'brass' | 'brown' | 'forest' | 'seafoam' | 'dark-green' | 'light-teal' | 'teal' | 'steel' | 'blue' | 'royal-blue' | 'cornflower' | 'navy' | 'lavender' | 'purple' | 'grape' | 'lilac' | 'pink' | 'magenta' | 'plum' | 'beige' | 'mink' | 'platinum' | 'anchor' | undefined | undefined"
+              }
+            },
+            {
+              "name": "active",
+              "type": {
+                "text": "'active' | 'inactive' | undefined"
+              },
+              "description": "Optional activity indicator.",
+              "parsedType": {
+                "text": "'active' | 'inactive' | undefined"
+              }
+            },
+            {
+              "name": "shape",
+              "type": {
+                "text": "'circular' | 'square' | undefined"
+              },
+              "description": "The avatar can have a circular or square shape.",
+              "parsedType": {
+                "text": "'circular' | 'square' | undefined"
+              }
+            },
+            {
+              "name": "appearance",
+              "type": {
+                "text": "'ring' | 'shadow' | 'ring-shadow' | undefined"
+              },
+              "description": "The appearance when `active=\"active\"`.",
+              "parsedType": {
+                "text": "'ring' | 'shadow' | 'ring-shadow' | undefined"
               }
             },
             {
@@ -1748,64 +1484,14 @@
               "name": "end"
             }
           ],
-          "members": [
-            {
-              "kind": "field",
-              "name": "appearance",
-              "type": {
-                "text": "'outline' | 'filled' | 'ghost' | 'tint'"
-              },
-              "privacy": "public",
-              "description": "The appearance the badge should have.",
-              "parsedType": {
-                "text": "'outline' | 'filled' | 'ghost' | 'tint'"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "color",
-              "type": {
-                "text": "'subtle' | 'brand' | 'danger' | 'important' | 'informative' | 'severe' | 'success' | 'warning'"
-              },
-              "privacy": "public",
-              "description": "The color the badge should have.",
-              "parsedType": {
-                "text": "'subtle' | 'brand' | 'danger' | 'important' | 'informative' | 'severe' | 'success' | 'warning'"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "shape",
-              "type": {
-                "text": "'circular' | 'rounded' | 'square' | undefined"
-              },
-              "privacy": "public",
-              "description": "The shape the badge should have.",
-              "parsedType": {
-                "text": "'circular' | 'rounded' | 'square' | undefined"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "size",
-              "type": {
-                "text": "'small' | 'medium' | 'large' | 'extra-large' | 'tiny' | 'extra-small' | undefined"
-              },
-              "privacy": "public",
-              "description": "The size the badge should have.",
-              "parsedType": {
-                "text": "'small' | 'medium' | 'large' | 'extra-large' | 'tiny' | 'extra-small' | undefined"
-              }
-            }
-          ],
           "attributes": [
             {
               "name": "appearance",
               "type": {
                 "text": "'outline' | 'filled' | 'ghost' | 'tint'"
               },
+              "default": "filled",
               "description": "The appearance the badge should have.",
-              "fieldName": "appearance",
               "parsedType": {
                 "text": "'outline' | 'filled' | 'ghost' | 'tint'"
               }
@@ -1815,8 +1501,8 @@
               "type": {
                 "text": "'subtle' | 'brand' | 'danger' | 'important' | 'informative' | 'severe' | 'success' | 'warning'"
               },
+              "default": "brand",
               "description": "The color the badge should have.",
-              "fieldName": "color",
               "parsedType": {
                 "text": "'subtle' | 'brand' | 'danger' | 'important' | 'informative' | 'severe' | 'success' | 'warning'"
               }
@@ -1827,7 +1513,6 @@
                 "text": "'circular' | 'rounded' | 'square' | undefined"
               },
               "description": "The shape the badge should have.",
-              "fieldName": "shape",
               "parsedType": {
                 "text": "'circular' | 'rounded' | 'square' | undefined"
               }
@@ -1838,7 +1523,6 @@
                 "text": "'small' | 'medium' | 'large' | 'extra-large' | 'tiny' | 'extra-small' | undefined"
               },
               "description": "The size the badge should have.",
-              "fieldName": "size",
               "parsedType": {
                 "text": "'small' | 'medium' | 'large' | 'extra-large' | 'tiny' | 'extra-small' | undefined"
               }
@@ -1883,30 +1567,6 @@
               },
               "privacy": "public",
               "description": "Indicates that the element is in an indeterminate or mixed state."
-            },
-            {
-              "kind": "field",
-              "name": "shape",
-              "type": {
-                "text": "'circular' | 'square' | undefined"
-              },
-              "privacy": "public",
-              "description": "Indicates the shape of the checkbox.",
-              "parsedType": {
-                "text": "'circular' | 'square' | undefined"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "size",
-              "type": {
-                "text": "'medium' | 'large' | undefined"
-              },
-              "privacy": "public",
-              "description": "Indicates the size of the control.",
-              "parsedType": {
-                "text": "'medium' | 'large' | undefined"
-              }
             },
             {
               "kind": "method",
@@ -2230,7 +1890,6 @@
                 "text": "'circular' | 'square' | undefined"
               },
               "description": "Indicates the shape of the checkbox.",
-              "fieldName": "shape",
               "parsedType": {
                 "text": "'circular' | 'square' | undefined"
               }
@@ -2241,7 +1900,6 @@
                 "text": "'medium' | 'large' | undefined"
               },
               "description": "Indicates the size of the control.",
-              "fieldName": "size",
               "parsedType": {
                 "text": "'medium' | 'large' | undefined"
               }
@@ -2395,7 +2053,6 @@
                 "text": "'primary' | 'outline' | 'subtle' | 'transparent' | undefined"
               },
               "description": "Indicates the styled appearance of the button.",
-              "fieldName": "appearance",
               "parsedType": {
                 "text": "'primary' | 'outline' | 'subtle' | 'transparent' | undefined"
               },
@@ -2410,7 +2067,6 @@
                 "text": "'circular' | 'rounded' | 'square' | undefined"
               },
               "description": "The shape of the button.",
-              "fieldName": "shape",
               "parsedType": {
                 "text": "'circular' | 'rounded' | 'square' | undefined"
               },
@@ -2425,7 +2081,6 @@
                 "text": "'small' | 'medium' | 'large' | undefined"
               },
               "description": "The size of the button.",
-              "fieldName": "size",
               "parsedType": {
                 "text": "'small' | 'medium' | 'large' | undefined"
               },
@@ -2441,7 +2096,6 @@
               },
               "default": "false",
               "description": "Indicates that the button should only display as an icon with no text content.",
-              "fieldName": "iconOnly",
               "inheritedFrom": {
                 "name": "Button",
                 "module": "src/button/button.ts"
@@ -2588,68 +2242,6 @@
             }
           ],
           "members": [
-            {
-              "kind": "field",
-              "name": "appearance",
-              "type": {
-                "text": "'primary' | 'outline' | 'subtle' | 'transparent' | undefined"
-              },
-              "privacy": "public",
-              "description": "Indicates the styled appearance of the button.",
-              "parsedType": {
-                "text": "'primary' | 'outline' | 'subtle' | 'transparent' | undefined"
-              },
-              "inheritedFrom": {
-                "name": "Button",
-                "module": "src/button/button.ts"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "shape",
-              "type": {
-                "text": "'circular' | 'rounded' | 'square' | undefined"
-              },
-              "privacy": "public",
-              "description": "The shape of the button.",
-              "parsedType": {
-                "text": "'circular' | 'rounded' | 'square' | undefined"
-              },
-              "inheritedFrom": {
-                "name": "Button",
-                "module": "src/button/button.ts"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "size",
-              "type": {
-                "text": "'small' | 'medium' | 'large' | undefined"
-              },
-              "privacy": "public",
-              "description": "The size of the button.",
-              "parsedType": {
-                "text": "'small' | 'medium' | 'large' | undefined"
-              },
-              "inheritedFrom": {
-                "name": "Button",
-                "module": "src/button/button.ts"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "iconOnly",
-              "type": {
-                "text": "boolean"
-              },
-              "privacy": "public",
-              "default": "false",
-              "description": "Indicates that the button should only display as an icon with no text content.",
-              "inheritedFrom": {
-                "name": "Button",
-                "module": "src/button/button.ts"
-              }
-            },
             {
               "kind": "field",
               "name": "defaultSlottedContent",
@@ -3435,77 +3027,13 @@
           "kind": "class",
           "description": "A Divider Custom HTML Element.\nBased on BaseDivider and includes style and layout specific attributes",
           "name": "Divider",
-          "members": [
-            {
-              "kind": "field",
-              "name": "alignContent",
-              "type": {
-                "text": "'start' | 'end' | 'center' | undefined"
-              },
-              "privacy": "public",
-              "parsedType": {
-                "text": "'start' | 'end' | 'center' | undefined"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "appearance",
-              "type": {
-                "text": "'subtle' | 'brand' | 'strong' | undefined"
-              },
-              "privacy": "public",
-              "parsedType": {
-                "text": "'subtle' | 'brand' | 'strong' | undefined"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "inset",
-              "type": {
-                "text": "boolean | undefined"
-              },
-              "privacy": "public"
-            },
-            {
-              "kind": "field",
-              "name": "role",
-              "type": {
-                "text": "'separator' | 'presentation'"
-              },
-              "privacy": "public",
-              "description": "The role of the element.",
-              "parsedType": {
-                "text": "'separator' | 'presentation'"
-              },
-              "inheritedFrom": {
-                "name": "BaseDivider",
-                "module": "src/divider/divider.base.ts"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "orientation",
-              "type": {
-                "text": "'horizontal' | 'vertical' | undefined"
-              },
-              "privacy": "public",
-              "description": "The orientation of the divider.",
-              "parsedType": {
-                "text": "'horizontal' | 'vertical' | undefined"
-              },
-              "inheritedFrom": {
-                "name": "BaseDivider",
-                "module": "src/divider/divider.base.ts"
-              }
-            }
-          ],
           "attributes": [
             {
               "name": "align-content",
               "type": {
                 "text": "'start' | 'end' | 'center' | undefined"
               },
-              "fieldName": "alignContent",
+              "description": "Determines the alignment of the content within the divider. Select from start or end. When not specified, the content will be aligned to the center.",
               "parsedType": {
                 "text": "'start' | 'end' | 'center' | undefined"
               }
@@ -3515,7 +3043,7 @@
               "type": {
                 "text": "'subtle' | 'brand' | 'strong' | undefined"
               },
-              "fieldName": "appearance",
+              "description": "A divider can have one of the preset appearances. Select from strong, brand, subtle. When not specified, the divider has its default appearance.",
               "parsedType": {
                 "text": "'subtle' | 'brand' | 'strong' | undefined"
               }
@@ -3523,9 +3051,10 @@
             {
               "name": "inset",
               "type": {
-                "text": "boolean | undefined"
+                "text": "boolean"
               },
-              "fieldName": "inset"
+              "default": "false",
+              "description": "Adds padding to the beginning and end of the divider."
             },
             {
               "name": "role",
@@ -3564,6 +3093,40 @@
           },
           "tagName": "fluent-divider",
           "customElement": true,
+          "members": [
+            {
+              "kind": "field",
+              "name": "role",
+              "type": {
+                "text": "'separator' | 'presentation'"
+              },
+              "privacy": "public",
+              "description": "The role of the element.",
+              "parsedType": {
+                "text": "'separator' | 'presentation'"
+              },
+              "inheritedFrom": {
+                "name": "BaseDivider",
+                "module": "src/divider/divider.base.ts"
+              }
+            },
+            {
+              "kind": "field",
+              "name": "orientation",
+              "type": {
+                "text": "'horizontal' | 'vertical' | undefined"
+              },
+              "privacy": "public",
+              "description": "The orientation of the divider.",
+              "parsedType": {
+                "text": "'horizontal' | 'vertical' | undefined"
+              },
+              "inheritedFrom": {
+                "name": "BaseDivider",
+                "module": "src/divider/divider.base.ts"
+              }
+            }
+          ],
           "modulePath": "./dist/esm/divider/divider.js",
           "definitionPath": "./dist/esm/divider/define.js",
           "cssProperties": [],
@@ -3633,34 +3196,11 @@
             },
             {
               "kind": "field",
-              "name": "position",
-              "type": {
-                "text": "'start' | 'end'"
-              },
-              "privacy": "public",
-              "description": "Sets the position of the drawer (start/end).",
-              "parsedType": {
-                "text": "'start' | 'end'"
-              }
-            },
-            {
-              "kind": "field",
               "name": "role",
               "type": {
                 "text": "string | null"
               },
               "privacy": "public"
-            },
-            {
-              "kind": "field",
-              "name": "size",
-              "type": {
-                "text": "'small' | 'medium' | 'large' | 'full'"
-              },
-              "privacy": "public",
-              "parsedType": {
-                "text": "'small' | 'medium' | 'large' | 'full'"
-              }
             },
             {
               "kind": "field",
@@ -3760,28 +3300,6 @@
               }
             },
             {
-              "name": "position",
-              "type": {
-                "text": "'start' | 'end'"
-              },
-              "description": "Sets the position of the drawer (start/end).",
-              "fieldName": "position",
-              "parsedType": {
-                "text": "'start' | 'end'"
-              }
-            },
-            {
-              "name": "size",
-              "type": {
-                "text": "'small' | 'medium' | 'large' | 'full'"
-              },
-              "fieldName": "size",
-              "parsedType": {
-                "text": "'small' | 'medium' | 'large' | 'full'"
-              },
-              "description": "Sets the size of the drawer (small/medium/large)."
-            },
-            {
               "description": "The ID of the element that describes the drawer.",
               "name": "ariaDescribedby"
             },
@@ -3804,6 +3322,28 @@
               },
               "description": "The ID of the element that describes the drawer.",
               "fieldName": "ariaDescribedby"
+            },
+            {
+              "name": "position",
+              "type": {
+                "text": "'start' | 'end'"
+              },
+              "default": "start",
+              "description": "Sets the position of the drawer (start/end).",
+              "parsedType": {
+                "text": "'start' | 'end'"
+              }
+            },
+            {
+              "name": "size",
+              "type": {
+                "text": "'small' | 'medium' | 'large' | 'full'"
+              },
+              "default": "medium",
+              "description": "Sets the size of the drawer (small/medium/large/full).",
+              "parsedType": {
+                "text": "'small' | 'medium' | 'large' | 'full'"
+              }
             }
           ],
           "superclass": {
@@ -3909,16 +3449,6 @@
             }
           ],
           "members": [
-            {
-              "kind": "field",
-              "name": "active",
-              "type": {
-                "text": "boolean"
-              },
-              "privacy": "public",
-              "default": "false",
-              "description": "Indicates that the option is active."
-            },
             {
               "kind": "field",
               "name": "defaultSelected",
@@ -4192,6 +3722,14 @@
               },
               "description": "The text to display in the dropdown control when the option is selected.",
               "fieldName": "textAttribute"
+            },
+            {
+              "name": "active",
+              "type": {
+                "text": "boolean"
+              },
+              "default": "false",
+              "description": "Indicates that the option is active."
             }
           ],
           "superclass": {
@@ -4394,31 +3932,149 @@
               }
             }
           ],
-          "members": [
+          "attributes": [
             {
-              "kind": "field",
               "name": "appearance",
               "type": {
-                "text": "string"
+                "text": "'outline' | 'transparent' | 'filled-darker' | 'filled-lighter'"
               },
-              "privacy": "public",
+              "default": "outline",
               "description": "The appearance of the dropdown.",
               "parsedType": {
-                "text": "string"
+                "text": "'outline' | 'transparent' | 'filled-darker' | 'filled-lighter'"
               }
             },
             {
-              "kind": "field",
               "name": "size",
               "type": {
-                "text": "'small' | 'medium' | 'large' | undefined"
+                "text": "'small' | 'medium' | 'large'"
               },
-              "privacy": "public",
+              "default": "medium",
               "description": "The size of the dropdown.",
               "parsedType": {
-                "text": "'small' | 'medium' | 'large' | undefined"
+                "text": "'small' | 'medium' | 'large'"
               }
             },
+            {
+              "name": "aria-labelledby",
+              "type": {
+                "text": "string"
+              },
+              "description": "The `aria-labelledby` attribute value of the dropdown.",
+              "fieldName": "ariaLabelledBy",
+              "inheritedFrom": {
+                "name": "BaseDropdown",
+                "module": "src/dropdown/dropdown.base.ts"
+              }
+            },
+            {
+              "name": "disabled",
+              "type": {
+                "text": "boolean | undefined"
+              },
+              "description": "The disabled state of the dropdown.",
+              "fieldName": "disabled",
+              "inheritedFrom": {
+                "name": "BaseDropdown",
+                "module": "src/dropdown/dropdown.base.ts"
+              }
+            },
+            {
+              "name": "id",
+              "type": {
+                "text": "string"
+              },
+              "description": "Sets the listbox ID to a unique value if one is not provided.",
+              "fieldName": "id",
+              "inheritedFrom": {
+                "name": "BaseDropdown",
+                "module": "src/dropdown/dropdown.base.ts"
+              }
+            },
+            {
+              "name": "value",
+              "type": {
+                "text": "string | undefined"
+              },
+              "description": "The value of the selected option.",
+              "fieldName": "initialValue",
+              "inheritedFrom": {
+                "name": "BaseDropdown",
+                "module": "src/dropdown/dropdown.base.ts"
+              }
+            },
+            {
+              "name": "multiple",
+              "type": {
+                "text": "boolean | undefined"
+              },
+              "description": "Indicates whether the dropdown allows multiple options to be selected.",
+              "fieldName": "multiple",
+              "inheritedFrom": {
+                "name": "BaseDropdown",
+                "module": "src/dropdown/dropdown.base.ts"
+              }
+            },
+            {
+              "name": "name",
+              "type": {
+                "text": "string"
+              },
+              "description": "The name of the dropdown.",
+              "fieldName": "name",
+              "inheritedFrom": {
+                "name": "BaseDropdown",
+                "module": "src/dropdown/dropdown.base.ts"
+              }
+            },
+            {
+              "name": "placeholder",
+              "type": {
+                "text": "string"
+              },
+              "description": "The placeholder text of the dropdown.",
+              "fieldName": "placeholder",
+              "inheritedFrom": {
+                "name": "BaseDropdown",
+                "module": "src/dropdown/dropdown.base.ts"
+              }
+            },
+            {
+              "name": "required",
+              "type": {
+                "text": "boolean"
+              },
+              "default": "false",
+              "description": "The required state of the dropdown.",
+              "fieldName": "required",
+              "inheritedFrom": {
+                "name": "BaseDropdown",
+                "module": "src/dropdown/dropdown.base.ts"
+              }
+            },
+            {
+              "name": "type",
+              "type": {
+                "text": "'combobox' | 'dropdown' | 'select'"
+              },
+              "description": "The dropdown type.",
+              "fieldName": "type",
+              "parsedType": {
+                "text": "'combobox' | 'dropdown' | 'select'"
+              },
+              "inheritedFrom": {
+                "name": "BaseDropdown",
+                "module": "src/dropdown/dropdown.base.ts"
+              }
+            }
+          ],
+          "superclass": {
+            "name": "BaseDropdown",
+            "module": "/src/dropdown/dropdown.base.js"
+          },
+          "tagName": "fluent-dropdown",
+          "customElement": true,
+          "members": [
             {
               "kind": "field",
               "name": "activeDescendant",
@@ -4637,20 +4293,6 @@
               "parsedType": {
                 "text": "'combobox' | 'dropdown' | 'select'"
               },
-              "inheritedFrom": {
-                "name": "BaseDropdown",
-                "module": "src/dropdown/dropdown.base.ts"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "valueAttribute",
-              "type": {
-                "text": "string"
-              },
-              "privacy": "public",
-              "default": "''",
-              "description": "The initial value of the control. When the control is a combobox, this value is used to set the value of the\ncontrol when the dropdown is initialized.",
               "inheritedFrom": {
                 "name": "BaseDropdown",
                 "module": "src/dropdown/dropdown.base.ts"
@@ -4968,149 +4610,6 @@
               }
             }
           ],
-          "attributes": [
-            {
-              "name": "appearance",
-              "type": {
-                "text": "string"
-              },
-              "description": "The appearance of the dropdown.",
-              "fieldName": "appearance",
-              "parsedType": {
-                "text": "string"
-              }
-            },
-            {
-              "name": "size",
-              "type": {
-                "text": "'small' | 'medium' | 'large' | undefined"
-              },
-              "description": "The size of the dropdown.",
-              "fieldName": "size",
-              "parsedType": {
-                "text": "'small' | 'medium' | 'large' | undefined"
-              }
-            },
-            {
-              "name": "aria-labelledby",
-              "type": {
-                "text": "string"
-              },
-              "description": "The `aria-labelledby` attribute value of the dropdown.",
-              "fieldName": "ariaLabelledBy",
-              "inheritedFrom": {
-                "name": "BaseDropdown",
-                "module": "src/dropdown/dropdown.base.ts"
-              }
-            },
-            {
-              "name": "disabled",
-              "type": {
-                "text": "boolean | undefined"
-              },
-              "description": "The disabled state of the dropdown.",
-              "fieldName": "disabled",
-              "inheritedFrom": {
-                "name": "BaseDropdown",
-                "module": "src/dropdown/dropdown.base.ts"
-              }
-            },
-            {
-              "name": "id",
-              "type": {
-                "text": "string"
-              },
-              "description": "Sets the listbox ID to a unique value if one is not provided.",
-              "fieldName": "id",
-              "inheritedFrom": {
-                "name": "BaseDropdown",
-                "module": "src/dropdown/dropdown.base.ts"
-              }
-            },
-            {
-              "name": "value",
-              "type": {
-                "text": "string"
-              },
-              "default": "''",
-              "description": "The value of the selected option.",
-              "fieldName": "initialValue",
-              "inheritedFrom": {
-                "name": "BaseDropdown",
-                "module": "src/dropdown/dropdown.base.ts"
-              }
-            },
-            {
-              "name": "multiple",
-              "type": {
-                "text": "boolean | undefined"
-              },
-              "description": "Indicates whether the dropdown allows multiple options to be selected.",
-              "fieldName": "multiple",
-              "inheritedFrom": {
-                "name": "BaseDropdown",
-                "module": "src/dropdown/dropdown.base.ts"
-              }
-            },
-            {
-              "name": "name",
-              "type": {
-                "text": "string"
-              },
-              "description": "The name of the dropdown.",
-              "fieldName": "name",
-              "inheritedFrom": {
-                "name": "BaseDropdown",
-                "module": "src/dropdown/dropdown.base.ts"
-              }
-            },
-            {
-              "name": "placeholder",
-              "type": {
-                "text": "string"
-              },
-              "description": "The placeholder text of the dropdown.",
-              "fieldName": "placeholder",
-              "inheritedFrom": {
-                "name": "BaseDropdown",
-                "module": "src/dropdown/dropdown.base.ts"
-              }
-            },
-            {
-              "name": "required",
-              "type": {
-                "text": "boolean"
-              },
-              "default": "false",
-              "description": "The required state of the dropdown.",
-              "fieldName": "required",
-              "inheritedFrom": {
-                "name": "BaseDropdown",
-                "module": "src/dropdown/dropdown.base.ts"
-              }
-            },
-            {
-              "name": "type",
-              "type": {
-                "text": "'combobox' | 'dropdown' | 'select'"
-              },
-              "description": "The dropdown type.",
-              "fieldName": "type",
-              "parsedType": {
-                "text": "'combobox' | 'dropdown' | 'select'"
-              },
-              "inheritedFrom": {
-                "name": "BaseDropdown",
-                "module": "src/dropdown/dropdown.base.ts"
-              }
-            }
-          ],
-          "superclass": {
-            "name": "BaseDropdown",
-            "module": "/src/dropdown/dropdown.base.js"
-          },
-          "tagName": "fluent-dropdown",
-          "customElement": true,
           "events": [
             {
               "type": {
@@ -5168,19 +4667,26 @@
               "name": "message"
             }
           ],
-          "members": [
+          "attributes": [
             {
-              "kind": "field",
-              "name": "labelPosition",
+              "name": "label-position",
               "type": {
                 "text": "'above' | 'after' | 'before'"
               },
-              "privacy": "public",
+              "default": "above",
               "description": "The position of the label relative to the input.",
               "parsedType": {
                 "text": "'above' | 'after' | 'before'"
               }
-            },
+            }
+          ],
+          "superclass": {
+            "name": "BaseField",
+            "module": "/src/field/field.base.js"
+          },
+          "tagName": "fluent-field",
+          "customElement": true,
+          "members": [
             {
               "kind": "method",
               "name": "labelSlotChanged",
@@ -5211,12 +4717,12 @@
               "kind": "field",
               "name": "input",
               "type": {
-                "text": "HTMLElement & ElementInternals & { elementInternals: ElementInternals, required: false | true, disabled: false | true, readOnly: false | true, checked: false | true, value: string }"
+                "text": "HTMLElement & ElementInternals & { elementInternals: ElementInternals, required: false | true, disabled: false | true, readOnly: false | true, checked: false | true, value: string, control: HTMLButtonElement | HTMLInputElement, constructor: { elementIdentity: string } }"
               },
               "privacy": "public",
               "description": "Reference to the first slotted input.",
               "parsedType": {
-                "text": "HTMLElement & ElementInternals & { elementInternals: ElementInternals, required: false | true, disabled: false | true, readOnly: false | true, checked: false | true, value: string }"
+                "text": "HTMLElement & ElementInternals & { elementInternals: ElementInternals, required: false | true, disabled: false | true, readOnly: false | true, checked: false | true, value: string, control: HTMLButtonElement | HTMLInputElement, constructor: { elementIdentity: string } }"
               },
               "inheritedFrom": {
                 "name": "BaseField",
@@ -5251,6 +4757,20 @@
             },
             {
               "kind": "method",
+              "name": "getLabelableInput",
+              "privacy": "private",
+              "return": {
+                "type": {
+                  "text": "Promise<HTMLElement | null>"
+                }
+              },
+              "inheritedFrom": {
+                "name": "BaseField",
+                "module": "src/field/field.base.ts"
+              }
+            },
+            {
+              "kind": "method",
               "name": "setValidationStates",
               "privacy": "public",
               "inheritedFrom": {
@@ -5271,25 +4791,6 @@
               }
             }
           ],
-          "attributes": [
-            {
-              "name": "label-position",
-              "type": {
-                "text": "'above' | 'after' | 'before'"
-              },
-              "description": "The position of the label relative to the input.",
-              "fieldName": "labelPosition",
-              "parsedType": {
-                "text": "'above' | 'after' | 'before'"
-              }
-            }
-          ],
-          "superclass": {
-            "name": "BaseField",
-            "module": "/src/field/field.base.js"
-          },
-          "tagName": "fluent-field",
-          "customElement": true,
           "modulePath": "./dist/esm/field/field.js",
           "definitionPath": "./dist/esm/field/define.js",
           "cssProperties": [],
@@ -5312,91 +4813,37 @@
               "name": ""
             }
           ],
-          "members": [
-            {
-              "kind": "field",
-              "name": "block",
-              "type": {
-                "text": "boolean | undefined"
-              },
-              "privacy": "public",
-              "description": "Image layout"
-            },
-            {
-              "kind": "field",
-              "name": "bordered",
-              "type": {
-                "text": "boolean | undefined"
-              },
-              "privacy": "public",
-              "description": "Image border"
-            },
-            {
-              "kind": "field",
-              "name": "shadow",
-              "type": {
-                "text": "boolean | undefined"
-              },
-              "privacy": "public",
-              "description": "Image shadow"
-            },
-            {
-              "kind": "field",
-              "name": "fit",
-              "type": {
-                "text": "'none' | 'center' | 'contain' | 'cover' | undefined"
-              },
-              "privacy": "public",
-              "description": "Image fit",
-              "parsedType": {
-                "text": "'none' | 'center' | 'contain' | 'cover' | undefined"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "shape",
-              "type": {
-                "text": "'circular' | 'rounded' | 'square' | undefined"
-              },
-              "privacy": "public",
-              "description": "Image shape",
-              "parsedType": {
-                "text": "'circular' | 'rounded' | 'square' | undefined"
-              }
-            }
-          ],
           "attributes": [
             {
               "name": "block",
               "type": {
-                "text": "boolean | undefined"
+                "text": "boolean"
               },
-              "description": "Image layout",
-              "fieldName": "block"
+              "default": "false",
+              "description": "Image layout."
             },
             {
               "name": "bordered",
               "type": {
-                "text": "boolean | undefined"
+                "text": "boolean"
               },
-              "description": "Image border",
-              "fieldName": "bordered"
+              "default": "false",
+              "description": "Image border."
             },
             {
               "name": "shadow",
               "type": {
-                "text": "boolean | undefined"
+                "text": "boolean"
               },
-              "description": "Image shadow",
-              "fieldName": "shadow"
+              "default": "false",
+              "description": "Image shadow."
             },
             {
               "name": "fit",
               "type": {
                 "text": "'none' | 'center' | 'contain' | 'cover' | undefined"
               },
-              "description": "Image fit",
-              "fieldName": "fit",
+              "description": "Image fit.",
               "parsedType": {
                 "text": "'none' | 'center' | 'contain' | 'cover' | undefined"
               }
@@ -5406,8 +4853,7 @@
               "type": {
                 "text": "'circular' | 'rounded' | 'square' | undefined"
               },
-              "description": "Image shape",
-              "fieldName": "shape",
+              "description": "Image shape.",
               "parsedType": {
                 "text": "'circular' | 'rounded' | 'square' | undefined"
               }
@@ -5448,40 +4894,6 @@
           "members": [
             {
               "kind": "field",
-              "name": "size",
-              "type": {
-                "text": "'small' | 'medium' | 'large' | undefined"
-              },
-              "privacy": "public",
-              "description": "Specifies font size of a label",
-              "parsedType": {
-                "text": "'small' | 'medium' | 'large' | undefined"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "weight",
-              "type": {
-                "text": "'regular' | 'semibold' | undefined"
-              },
-              "privacy": "public",
-              "description": "Specifies font weight of a label",
-              "parsedType": {
-                "text": "'regular' | 'semibold' | undefined"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "disabled",
-              "type": {
-                "text": "boolean"
-              },
-              "privacy": "public",
-              "default": "false",
-              "description": "Specifies styles for label when associated input is disabled"
-            },
-            {
-              "kind": "field",
               "name": "required",
               "type": {
                 "text": "boolean"
@@ -5493,12 +4905,20 @@
           ],
           "attributes": [
             {
+              "name": "required",
+              "type": {
+                "text": "boolean"
+              },
+              "default": "false",
+              "description": "Specifies styles for label when associated input is a required field",
+              "fieldName": "required"
+            },
+            {
               "name": "size",
               "type": {
                 "text": "'small' | 'medium' | 'large' | undefined"
               },
-              "description": "Specifies font size of a label",
-              "fieldName": "size",
+              "description": "Specifies the font size of the label.",
               "parsedType": {
                 "text": "'small' | 'medium' | 'large' | undefined"
               }
@@ -5508,8 +4928,7 @@
               "type": {
                 "text": "'regular' | 'semibold' | undefined"
               },
-              "description": "Specifies font weight of a label",
-              "fieldName": "weight",
+              "description": "Specifies the font weight of the label.",
               "parsedType": {
                 "text": "'regular' | 'semibold' | undefined"
               }
@@ -5520,17 +4939,7 @@
                 "text": "boolean"
               },
               "default": "false",
-              "description": "Specifies styles for label when associated input is disabled",
-              "fieldName": "disabled"
-            },
-            {
-              "name": "required",
-              "type": {
-                "text": "boolean"
-              },
-              "default": "false",
-              "description": "Specifies styles for label when associated input is a required field",
-              "fieldName": "required"
+              "description": "Specifies styles for the label when its associated input is disabled."
             }
           ],
           "superclass": {
@@ -5579,29 +4988,150 @@
               }
             }
           ],
-          "members": [
+          "attributes": [
             {
-              "kind": "field",
               "name": "appearance",
               "type": {
-                "text": "'subtle' | undefined | undefined"
+                "text": "'subtle' | undefined"
               },
-              "privacy": "public",
               "description": "The appearance the link should have.",
               "parsedType": {
-                "text": "'subtle' | undefined | undefined"
+                "text": "'subtle' | undefined"
               }
             },
             {
-              "kind": "field",
               "name": "inline",
               "type": {
                 "text": "boolean"
               },
-              "privacy": "public",
               "default": "false",
-              "description": "The link is inline with text\nIn chromium browsers, if the link is contained within a semantic\ntext element (`h1`, `h2`, `h3`, `h4`, `h5`, `h6`, `p`) or `fluent-text`,\n`:host-context()` ensures inline links are styled appropriately."
+              "description": "The link is inline with text. In chromium browsers, if the link is contained within a semantic text element (`h1`, `h2`, `h3`, `h4`, `h5`, `h6`, `p`) or `fluent-text`, `:host-context()` ensures inline links are styled appropriately."
             },
+            {
+              "name": "download",
+              "type": {
+                "text": "string | undefined"
+              },
+              "description": "Prompts the user to save the linked URL.",
+              "fieldName": "download",
+              "inheritedFrom": {
+                "name": "BaseAnchor",
+                "module": "src/anchor-button/anchor-button.base.ts"
+              }
+            },
+            {
+              "name": "href",
+              "type": {
+                "text": "string | undefined"
+              },
+              "description": "The URL the hyperlink references.",
+              "fieldName": "href",
+              "inheritedFrom": {
+                "name": "BaseAnchor",
+                "module": "src/anchor-button/anchor-button.base.ts"
+              }
+            },
+            {
+              "name": "hreflang",
+              "type": {
+                "text": "string | undefined"
+              },
+              "description": "Hints at the language of the referenced resource.",
+              "fieldName": "hreflang",
+              "inheritedFrom": {
+                "name": "BaseAnchor",
+                "module": "src/anchor-button/anchor-button.base.ts"
+              }
+            },
+            {
+              "name": "ping",
+              "type": {
+                "text": "string | undefined"
+              },
+              "description": "The ping attribute.",
+              "fieldName": "ping",
+              "inheritedFrom": {
+                "name": "BaseAnchor",
+                "module": "src/anchor-button/anchor-button.base.ts"
+              }
+            },
+            {
+              "name": "referrerpolicy",
+              "type": {
+                "text": "string | undefined"
+              },
+              "description": "The referrerpolicy attribute.\nSee The https://developer.mozilla.org/docs/Web/HTML/Element/a#referrerpolicy | `referrerpolicy` attribute",
+              "fieldName": "referrerpolicy",
+              "inheritedFrom": {
+                "name": "BaseAnchor",
+                "module": "src/anchor-button/anchor-button.base.ts"
+              }
+            },
+            {
+              "name": "rel",
+              "type": {
+                "text": "string"
+              },
+              "description": "The rel attribute.\nSee The https://developer.mozilla.org/docs/Web/HTML/Element/a#rel | `rel` attribute",
+              "fieldName": "rel",
+              "inheritedFrom": {
+                "name": "BaseAnchor",
+                "module": "src/anchor-button/anchor-button.base.ts"
+              }
+            },
+            {
+              "name": "target",
+              "type": {
+                "text": "'_blank' | '_self' | '_parent' | '_top' | undefined"
+              },
+              "description": "The target attribute.",
+              "fieldName": "target",
+              "parsedType": {
+                "text": "'_blank' | '_self' | '_parent' | '_top' | undefined"
+              },
+              "inheritedFrom": {
+                "name": "BaseAnchor",
+                "module": "src/anchor-button/anchor-button.base.ts"
+              }
+            },
+            {
+              "name": "type",
+              "type": {
+                "text": "string | undefined"
+              },
+              "description": "The type attribute.",
+              "fieldName": "type",
+              "inheritedFrom": {
+                "name": "BaseAnchor",
+                "module": "src/anchor-button/anchor-button.base.ts"
+              }
+            }
+          ],
+          "superclass": {
+            "name": "BaseAnchor",
+            "module": "/src/anchor-button/anchor-button.base.js"
+          },
+          "tagName": "fluent-link",
+          "customElement": true,
+          "cssParts": [
+            {
+              "description": "The anchor element",
+              "name": "control",
+              "inheritedFrom": {
+                "name": "BaseAnchor",
+                "module": "src/anchor-button/anchor-button.base.ts"
+              }
+            },
+            {
+              "description": "The element wrapping anchor content",
+              "name": "content",
+              "inheritedFrom": {
+                "name": "BaseAnchor",
+                "module": "src/anchor-button/anchor-button.base.ts"
+              }
+            }
+          ],
+          "members": [
             {
               "kind": "field",
               "name": "download",
@@ -5760,151 +5290,6 @@
               }
             }
           ],
-          "attributes": [
-            {
-              "name": "appearance",
-              "type": {
-                "text": "'subtle' | undefined | undefined"
-              },
-              "description": "The appearance the link should have.",
-              "fieldName": "appearance",
-              "parsedType": {
-                "text": "'subtle' | undefined | undefined"
-              }
-            },
-            {
-              "name": "inline",
-              "type": {
-                "text": "boolean"
-              },
-              "default": "false",
-              "description": "The link is inline with text\nIn chromium browsers, if the link is contained within a semantic\ntext element (`h1`, `h2`, `h3`, `h4`, `h5`, `h6`, `p`) or `fluent-text`,\n`:host-context()` ensures inline links are styled appropriately.",
-              "fieldName": "inline"
-            },
-            {
-              "name": "download",
-              "type": {
-                "text": "string | undefined"
-              },
-              "description": "Prompts the user to save the linked URL.",
-              "fieldName": "download",
-              "inheritedFrom": {
-                "name": "BaseAnchor",
-                "module": "src/anchor-button/anchor-button.base.ts"
-              }
-            },
-            {
-              "name": "href",
-              "type": {
-                "text": "string | undefined"
-              },
-              "description": "The URL the hyperlink references.",
-              "fieldName": "href",
-              "inheritedFrom": {
-                "name": "BaseAnchor",
-                "module": "src/anchor-button/anchor-button.base.ts"
-              }
-            },
-            {
-              "name": "hreflang",
-              "type": {
-                "text": "string | undefined"
-              },
-              "description": "Hints at the language of the referenced resource.",
-              "fieldName": "hreflang",
-              "inheritedFrom": {
-                "name": "BaseAnchor",
-                "module": "src/anchor-button/anchor-button.base.ts"
-              }
-            },
-            {
-              "name": "ping",
-              "type": {
-                "text": "string | undefined"
-              },
-              "description": "The ping attribute.",
-              "fieldName": "ping",
-              "inheritedFrom": {
-                "name": "BaseAnchor",
-                "module": "src/anchor-button/anchor-button.base.ts"
-              }
-            },
-            {
-              "name": "referrerpolicy",
-              "type": {
-                "text": "string | undefined"
-              },
-              "description": "The referrerpolicy attribute.\nSee The https://developer.mozilla.org/docs/Web/HTML/Element/a#referrerpolicy | `referrerpolicy` attribute",
-              "fieldName": "referrerpolicy",
-              "inheritedFrom": {
-                "name": "BaseAnchor",
-                "module": "src/anchor-button/anchor-button.base.ts"
-              }
-            },
-            {
-              "name": "rel",
-              "type": {
-                "text": "string"
-              },
-              "description": "The rel attribute.\nSee The https://developer.mozilla.org/docs/Web/HTML/Element/a#rel | `rel` attribute",
-              "fieldName": "rel",
-              "inheritedFrom": {
-                "name": "BaseAnchor",
-                "module": "src/anchor-button/anchor-button.base.ts"
-              }
-            },
-            {
-              "name": "target",
-              "type": {
-                "text": "'_blank' | '_self' | '_parent' | '_top' | undefined"
-              },
-              "description": "The target attribute.",
-              "fieldName": "target",
-              "parsedType": {
-                "text": "'_blank' | '_self' | '_parent' | '_top' | undefined"
-              },
-              "inheritedFrom": {
-                "name": "BaseAnchor",
-                "module": "src/anchor-button/anchor-button.base.ts"
-              }
-            },
-            {
-              "name": "type",
-              "type": {
-                "text": "string | undefined"
-              },
-              "description": "The type attribute.",
-              "fieldName": "type",
-              "inheritedFrom": {
-                "name": "BaseAnchor",
-                "module": "src/anchor-button/anchor-button.base.ts"
-              }
-            }
-          ],
-          "superclass": {
-            "name": "BaseAnchor",
-            "module": "/src/anchor-button/anchor-button.base.js"
-          },
-          "tagName": "fluent-link",
-          "customElement": true,
-          "cssParts": [
-            {
-              "description": "The anchor element",
-              "name": "control",
-              "inheritedFrom": {
-                "name": "BaseAnchor",
-                "module": "src/anchor-button/anchor-button.base.ts"
-              }
-            },
-            {
-              "description": "The element wrapping anchor content",
-              "name": "content",
-              "inheritedFrom": {
-                "name": "BaseAnchor",
-                "module": "src/anchor-button/anchor-button.base.ts"
-              }
-            }
-          ],
           "modulePath": "./dist/esm/link/link.js",
           "definitionPath": "./dist/esm/link/define.js",
           "cssProperties": [],
@@ -5970,7 +5355,6 @@
                 "text": "'primary' | 'outline' | 'subtle' | 'transparent' | undefined"
               },
               "description": "Indicates the styled appearance of the button.",
-              "fieldName": "appearance",
               "parsedType": {
                 "text": "'primary' | 'outline' | 'subtle' | 'transparent' | undefined"
               },
@@ -5985,7 +5369,6 @@
                 "text": "'circular' | 'rounded' | 'square' | undefined"
               },
               "description": "The shape of the button.",
-              "fieldName": "shape",
               "parsedType": {
                 "text": "'circular' | 'rounded' | 'square' | undefined"
               },
@@ -6000,7 +5383,6 @@
                 "text": "'small' | 'medium' | 'large' | undefined"
               },
               "description": "The size of the button.",
-              "fieldName": "size",
               "parsedType": {
                 "text": "'small' | 'medium' | 'large' | undefined"
               },
@@ -6016,7 +5398,6 @@
               },
               "default": "false",
               "description": "Indicates that the button should only display as an icon with no text content.",
-              "fieldName": "iconOnly",
               "inheritedFrom": {
                 "name": "Button",
                 "module": "src/button/button.ts"
@@ -6163,68 +5544,6 @@
             }
           ],
           "members": [
-            {
-              "kind": "field",
-              "name": "appearance",
-              "type": {
-                "text": "'primary' | 'outline' | 'subtle' | 'transparent' | undefined"
-              },
-              "privacy": "public",
-              "description": "Indicates the styled appearance of the button.",
-              "parsedType": {
-                "text": "'primary' | 'outline' | 'subtle' | 'transparent' | undefined"
-              },
-              "inheritedFrom": {
-                "name": "Button",
-                "module": "src/button/button.ts"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "shape",
-              "type": {
-                "text": "'circular' | 'rounded' | 'square' | undefined"
-              },
-              "privacy": "public",
-              "description": "The shape of the button.",
-              "parsedType": {
-                "text": "'circular' | 'rounded' | 'square' | undefined"
-              },
-              "inheritedFrom": {
-                "name": "Button",
-                "module": "src/button/button.ts"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "size",
-              "type": {
-                "text": "'small' | 'medium' | 'large' | undefined"
-              },
-              "privacy": "public",
-              "description": "The size of the button.",
-              "parsedType": {
-                "text": "'small' | 'medium' | 'large' | undefined"
-              },
-              "inheritedFrom": {
-                "name": "Button",
-                "module": "src/button/button.ts"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "iconOnly",
-              "type": {
-                "text": "boolean"
-              },
-              "privacy": "public",
-              "default": "false",
-              "description": "Indicates that the button should only display as an icon with no text content.",
-              "inheritedFrom": {
-                "name": "Button",
-                "module": "src/button/button.ts"
-              }
-            },
             {
               "kind": "field",
               "name": "defaultSlottedContent",
@@ -6994,15 +6313,6 @@
             },
             {
               "kind": "field",
-              "name": "split",
-              "type": {
-                "text": "boolean | undefined"
-              },
-              "privacy": "public",
-              "description": "Determines if the menu is in split state."
-            },
-            {
-              "kind": "field",
               "name": "slottedMenuList",
               "type": {
                 "text": "HTMLElement[]"
@@ -7274,10 +6584,10 @@
             {
               "name": "split",
               "type": {
-                "text": "boolean | undefined"
+                "text": "boolean"
               },
-              "description": "Determines if the menu is in split state.",
-              "fieldName": "split"
+              "default": "false",
+              "description": "Determines if the menu is in split state."
             }
           ],
           "superclass": {
@@ -7322,42 +6632,6 @@
           "members": [
             {
               "kind": "field",
-              "name": "shape",
-              "type": {
-                "text": "'rounded' | 'square' | undefined"
-              },
-              "privacy": "public",
-              "description": "Sets the shape of the Message Bar.",
-              "parsedType": {
-                "text": "'rounded' | 'square' | undefined"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "layout",
-              "type": {
-                "text": "'multiline' | 'singleline' | undefined"
-              },
-              "privacy": "public",
-              "description": "Sets the layout of the control.",
-              "parsedType": {
-                "text": "'multiline' | 'singleline' | undefined"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "intent",
-              "type": {
-                "text": "'success' | 'warning' | 'error' | 'info' | undefined"
-              },
-              "privacy": "public",
-              "description": "Sets the intent of the control.",
-              "parsedType": {
-                "text": "'success' | 'warning' | 'error' | 'info' | undefined"
-              }
-            },
-            {
-              "kind": "field",
               "name": "dismissMessageBar",
               "privacy": "public",
               "description": "Method to emit a `dismiss` event when the message bar is dismissed"
@@ -7387,7 +6661,6 @@
                 "text": "'rounded' | 'square' | undefined"
               },
               "description": "Sets the shape of the Message Bar.",
-              "fieldName": "shape",
               "parsedType": {
                 "text": "'rounded' | 'square' | undefined"
               }
@@ -7398,7 +6671,6 @@
                 "text": "'multiline' | 'singleline' | undefined"
               },
               "description": "Sets the layout of the control.",
-              "fieldName": "layout",
               "parsedType": {
                 "text": "'multiline' | 'singleline' | undefined"
               }
@@ -7409,7 +6681,6 @@
                 "text": "'success' | 'warning' | 'error' | 'info' | undefined"
               },
               "description": "Sets the intent of the control.",
-              "fieldName": "intent",
               "parsedType": {
                 "text": "'success' | 'warning' | 'error' | 'info' | undefined"
               }
@@ -7440,40 +6711,70 @@
               "name": "indicator"
             }
           ],
-          "members": [
+          "attributes": [
             {
-              "kind": "field",
               "name": "thickness",
               "type": {
                 "text": "'medium' | 'large' | undefined"
               },
-              "privacy": "public",
-              "description": "The thickness of the progress bar\n\nThe thickness of the progress bar\n\nHTML Attribute: `thickness`",
+              "description": "The thickness of the progress bar.",
               "parsedType": {
                 "text": "'medium' | 'large' | undefined"
               }
             },
             {
-              "kind": "field",
               "name": "shape",
               "type": {
                 "text": "'rounded' | 'square' | undefined"
               },
-              "privacy": "public",
-              "description": "The shape of the progress bar\nThe shape of the progress bar\n\nHTML Attribute: `shape`",
+              "description": "The shape of the progress bar.",
               "parsedType": {
                 "text": "'rounded' | 'square' | undefined"
               }
             },
             {
-              "kind": "field",
-              "name": "validationState",
+              "name": "value",
+              "type": {
+                "text": "number | undefined"
+              },
+              "description": "The value of the progress\nThe value of the progress\n\nHTML Attribute: `value`",
+              "fieldName": "value",
+              "inheritedFrom": {
+                "name": "BaseProgressBar",
+                "module": "src/progress-bar/progress-bar.base.ts"
+              }
+            },
+            {
+              "name": "min",
+              "type": {
+                "text": "number | undefined"
+              },
+              "description": "The minimum value\nThe minimum value\n\nHTML Attribute: `min`",
+              "fieldName": "min",
+              "inheritedFrom": {
+                "name": "BaseProgressBar",
+                "module": "src/progress-bar/progress-bar.base.ts"
+              }
+            },
+            {
+              "name": "max",
+              "type": {
+                "text": "number | undefined"
+              },
+              "description": "The maximum value\nThe maximum value\n\nHTML Attribute: `max`",
+              "fieldName": "max",
+              "inheritedFrom": {
+                "name": "BaseProgressBar",
+                "module": "src/progress-bar/progress-bar.base.ts"
+              }
+            },
+            {
+              "name": "validation-state",
               "type": {
                 "text": "'success' | 'warning' | 'error' | null"
               },
-              "privacy": "public",
               "default": "null",
-              "description": "The validation state of the progress bar\nThe validation state of the progress bar\n\nHTML Attribute: `validation-state`",
+              "description": "The validation state of the progress bar.",
               "parsedType": {
                 "text": "'success' | 'warning' | 'error' | null"
               },
@@ -7481,33 +6782,15 @@
                 "name": "BaseProgressBar",
                 "module": "src/progress-bar/progress-bar.base.ts"
               }
-            },
-            {
-              "kind": "method",
-              "name": "validationStateChanged",
-              "privacy": "public",
-              "parameters": [
-                {
-                  "name": "prev",
-                  "type": {
-                    "text": "ProgressBarValidationState | undefined"
-                  },
-                  "description": "the previous state"
-                },
-                {
-                  "name": "next",
-                  "type": {
-                    "text": "ProgressBarValidationState | undefined"
-                  },
-                  "description": "the next state"
-                }
-              ],
-              "description": "Handles changes to validation-state attribute custom states",
-              "inheritedFrom": {
-                "name": "BaseProgressBar",
-                "module": "src/progress-bar/progress-bar.base.ts"
-              }
-            },
+            }
+          ],
+          "superclass": {
+            "name": "BaseProgressBar",
+            "module": "/src/progress-bar/progress-bar.base.js"
+          },
+          "tagName": "fluent-progress-bar",
+          "customElement": true,
+          "members": [
             {
               "kind": "field",
               "name": "value",
@@ -7591,88 +6874,6 @@
               }
             }
           ],
-          "attributes": [
-            {
-              "name": "thickness",
-              "type": {
-                "text": "'medium' | 'large' | undefined"
-              },
-              "description": "The thickness of the progress bar\n\nThe thickness of the progress bar\n\nHTML Attribute: `thickness`",
-              "fieldName": "thickness",
-              "parsedType": {
-                "text": "'medium' | 'large' | undefined"
-              }
-            },
-            {
-              "name": "shape",
-              "type": {
-                "text": "'rounded' | 'square' | undefined"
-              },
-              "description": "The shape of the progress bar\nThe shape of the progress bar\n\nHTML Attribute: `shape`",
-              "fieldName": "shape",
-              "parsedType": {
-                "text": "'rounded' | 'square' | undefined"
-              }
-            },
-            {
-              "name": "validation-state",
-              "type": {
-                "text": "'success' | 'warning' | 'error' | null"
-              },
-              "default": "null",
-              "description": "The validation state of the progress bar\nThe validation state of the progress bar\n\nHTML Attribute: `validation-state`",
-              "fieldName": "validationState",
-              "parsedType": {
-                "text": "'success' | 'warning' | 'error' | null"
-              },
-              "inheritedFrom": {
-                "name": "BaseProgressBar",
-                "module": "src/progress-bar/progress-bar.base.ts"
-              }
-            },
-            {
-              "name": "value",
-              "type": {
-                "text": "number | undefined"
-              },
-              "description": "The value of the progress\nThe value of the progress\n\nHTML Attribute: `value`",
-              "fieldName": "value",
-              "inheritedFrom": {
-                "name": "BaseProgressBar",
-                "module": "src/progress-bar/progress-bar.base.ts"
-              }
-            },
-            {
-              "name": "min",
-              "type": {
-                "text": "number | undefined"
-              },
-              "description": "The minimum value\nThe minimum value\n\nHTML Attribute: `min`",
-              "fieldName": "min",
-              "inheritedFrom": {
-                "name": "BaseProgressBar",
-                "module": "src/progress-bar/progress-bar.base.ts"
-              }
-            },
-            {
-              "name": "max",
-              "type": {
-                "text": "number | undefined"
-              },
-              "description": "The maximum value\nThe maximum value\n\nHTML Attribute: `max`",
-              "fieldName": "max",
-              "inheritedFrom": {
-                "name": "BaseProgressBar",
-                "module": "src/progress-bar/progress-bar.base.ts"
-              }
-            }
-          ],
-          "superclass": {
-            "name": "BaseProgressBar",
-            "module": "/src/progress-bar/progress-bar.base.js"
-          },
-          "tagName": "fluent-progress-bar",
-          "customElement": true,
           "modulePath": "./dist/esm/progress-bar/progress-bar.js",
           "definitionPath": "./dist/esm/progress-bar/define.js",
           "cssProperties": [],
@@ -8619,43 +7820,104 @@
           "kind": "class",
           "description": "A Rating Display Custom HTML Element.\nBased on BaseRatingDisplay and includes style and layout specific attributes",
           "name": "RatingDisplay",
-          "members": [
+          "attributes": [
             {
-              "kind": "field",
               "name": "color",
               "type": {
-                "text": "'marigold' | 'neutral' | 'brand' | undefined"
+                "text": "'marigold' | 'neutral' | 'brand'"
               },
-              "privacy": "public",
+              "default": "marigold",
               "description": "The color of the rating display icons.",
-              "default": "`marigold`",
               "parsedType": {
-                "text": "'marigold' | 'neutral' | 'brand' | undefined"
+                "text": "'marigold' | 'neutral' | 'brand'"
               }
             },
             {
-              "kind": "field",
               "name": "size",
               "type": {
-                "text": "'small' | 'medium' | 'large' | undefined"
+                "text": "'small' | 'medium' | 'large'"
               },
-              "privacy": "public",
+              "default": "medium",
               "description": "The size of the component.",
-              "default": "'medium'",
               "parsedType": {
-                "text": "'small' | 'medium' | 'large' | undefined"
+                "text": "'small' | 'medium' | 'large'"
               }
             },
             {
-              "kind": "field",
               "name": "compact",
               "type": {
                 "text": "boolean"
               },
-              "privacy": "public",
               "default": "false",
               "description": "Renders a single filled icon with a label next to it."
             },
+            {
+              "name": "count",
+              "type": {
+                "text": "number | undefined"
+              },
+              "description": "The number of ratings.",
+              "fieldName": "count",
+              "inheritedFrom": {
+                "name": "BaseRatingDisplay",
+                "module": "src/rating-display/rating-display.base.ts"
+              }
+            },
+            {
+              "name": "icon-view-box",
+              "type": {
+                "text": "string | undefined"
+              },
+              "description": "The `viewBox` attribute of the icon <svg> element.",
+              "deprecated": "Add `viewBox` attribute on the custom SVG directly.",
+              "fieldName": "iconViewBox",
+              "inheritedFrom": {
+                "name": "BaseRatingDisplay",
+                "module": "src/rating-display/rating-display.base.ts"
+              }
+            },
+            {
+              "name": "max",
+              "type": {
+                "text": "number | undefined"
+              },
+              "description": "The maximum possible value of the rating.\nThis attribute determines the number of icons displayed.\nMust be a whole number greater than 1.",
+              "fieldName": "max",
+              "inheritedFrom": {
+                "name": "BaseRatingDisplay",
+                "module": "src/rating-display/rating-display.base.ts"
+              }
+            },
+            {
+              "name": "value",
+              "type": {
+                "text": "number | undefined"
+              },
+              "description": "The value of the rating.",
+              "fieldName": "value",
+              "inheritedFrom": {
+                "name": "BaseRatingDisplay",
+                "module": "src/rating-display/rating-display.base.ts"
+              }
+            }
+          ],
+          "superclass": {
+            "name": "BaseRatingDisplay",
+            "module": "/src/rating-display/rating-display.base.js"
+          },
+          "tagName": "fluent-rating-display",
+          "customElement": true,
+          "slots": [
+            {
+              "description": "SVG element used as the rating icon",
+              "name": "icon",
+              "inheritedFrom": {
+                "name": "BaseRatingDisplay",
+                "module": "src/rating-display/rating-display.base.ts"
+              }
+            }
+          ],
+          "members": [
             {
               "kind": "field",
               "name": "numberFormatter",
@@ -8800,106 +8062,6 @@
               }
             }
           ],
-          "attributes": [
-            {
-              "name": "color",
-              "type": {
-                "text": "'marigold' | 'neutral' | 'brand' | undefined"
-              },
-              "description": "The color of the rating display icons.",
-              "default": "`marigold`",
-              "fieldName": "color",
-              "parsedType": {
-                "text": "'marigold' | 'neutral' | 'brand' | undefined"
-              }
-            },
-            {
-              "name": "size",
-              "type": {
-                "text": "'small' | 'medium' | 'large' | undefined"
-              },
-              "description": "The size of the component.",
-              "default": "'medium'",
-              "fieldName": "size",
-              "parsedType": {
-                "text": "'small' | 'medium' | 'large' | undefined"
-              }
-            },
-            {
-              "name": "compact",
-              "type": {
-                "text": "boolean"
-              },
-              "default": "false",
-              "description": "Renders a single filled icon with a label next to it.",
-              "fieldName": "compact"
-            },
-            {
-              "name": "count",
-              "type": {
-                "text": "number | undefined"
-              },
-              "description": "The number of ratings.",
-              "fieldName": "count",
-              "inheritedFrom": {
-                "name": "BaseRatingDisplay",
-                "module": "src/rating-display/rating-display.base.ts"
-              }
-            },
-            {
-              "name": "icon-view-box",
-              "type": {
-                "text": "string | undefined"
-              },
-              "description": "The `viewBox` attribute of the icon <svg> element.",
-              "deprecated": "Add `viewBox` attribute on the custom SVG directly.",
-              "fieldName": "iconViewBox",
-              "inheritedFrom": {
-                "name": "BaseRatingDisplay",
-                "module": "src/rating-display/rating-display.base.ts"
-              }
-            },
-            {
-              "name": "max",
-              "type": {
-                "text": "number | undefined"
-              },
-              "description": "The maximum possible value of the rating.\nThis attribute determines the number of icons displayed.\nMust be a whole number greater than 1.",
-              "fieldName": "max",
-              "inheritedFrom": {
-                "name": "BaseRatingDisplay",
-                "module": "src/rating-display/rating-display.base.ts"
-              }
-            },
-            {
-              "name": "value",
-              "type": {
-                "text": "number | undefined"
-              },
-              "description": "The value of the rating.",
-              "fieldName": "value",
-              "inheritedFrom": {
-                "name": "BaseRatingDisplay",
-                "module": "src/rating-display/rating-display.base.ts"
-              }
-            }
-          ],
-          "superclass": {
-            "name": "BaseRatingDisplay",
-            "module": "/src/rating-display/rating-display.base.js"
-          },
-          "tagName": "fluent-rating-display",
-          "customElement": true,
-          "slots": [
-            {
-              "description": "SVG element used as the rating icon",
-              "name": "icon",
-              "inheritedFrom": {
-                "name": "BaseRatingDisplay",
-                "module": "src/rating-display/rating-display.base.ts"
-              }
-            }
-          ],
           "modulePath": "./dist/esm/rating-display/rating-display.js",
           "definitionPath": "./dist/esm/rating-display/define.js",
           "cssProperties": [],
@@ -8954,18 +8116,6 @@
               "privacy": "public",
               "description": "A reference to all associated `<label>` elements.",
               "readonly": true
-            },
-            {
-              "kind": "field",
-              "name": "size",
-              "type": {
-                "text": "'small' | 'medium' | undefined"
-              },
-              "privacy": "public",
-              "description": "The size of the slider",
-              "parsedType": {
-                "text": "'small' | 'medium' | undefined"
-              }
             },
             {
               "kind": "method",
@@ -9419,17 +8569,6 @@
           ],
           "attributes": [
             {
-              "name": "size",
-              "type": {
-                "text": "'small' | 'medium' | undefined"
-              },
-              "description": "The size of the slider",
-              "fieldName": "size",
-              "parsedType": {
-                "text": "'small' | 'medium' | undefined"
-              }
-            },
-            {
               "name": "value",
               "type": {
                 "text": "string"
@@ -9494,6 +8633,16 @@
               "parsedType": {
                 "text": "'single-value'"
               }
+            },
+            {
+              "name": "size",
+              "type": {
+                "text": "'small' | 'medium' | undefined"
+              },
+              "description": "The size of the slider.",
+              "parsedType": {
+                "text": "'small' | 'medium' | undefined"
+              }
             }
           ],
           "superclass": {
@@ -9515,31 +8664,35 @@
           "kind": "class",
           "description": "A Spinner Custom HTML Element.\nBased on BaseSpinner and includes style and layout specific attributes",
           "name": "Spinner",
-          "members": [
+          "attributes": [
             {
-              "kind": "field",
-              "name": "size",
-              "type": {
-                "text": "'small' | 'medium' | 'large' | 'extra-large' | 'tiny' | 'extra-small' | 'huge' | undefined"
-              },
-              "privacy": "public",
-              "description": "The size of the spinner",
-              "parsedType": {
-                "text": "'small' | 'medium' | 'large' | 'extra-large' | 'tiny' | 'extra-small' | 'huge' | undefined"
-              }
-            },
-            {
-              "kind": "field",
               "name": "appearance",
               "type": {
                 "text": "'primary' | 'inverted' | undefined"
               },
-              "privacy": "public",
-              "description": "The appearance of the spinner",
+              "description": "The appearance of the spinner.",
               "parsedType": {
                 "text": "'primary' | 'inverted' | undefined"
               }
             },
+            {
+              "name": "size",
+              "type": {
+                "text": "'small' | 'medium' | 'large' | 'extra-large' | 'tiny' | 'extra-small' | 'huge' | undefined"
+              },
+              "description": "The size of the spinner.",
+              "parsedType": {
+                "text": "'small' | 'medium' | 'large' | 'extra-large' | 'tiny' | 'extra-small' | 'huge' | undefined"
+              }
+            }
+          ],
+          "superclass": {
+            "name": "BaseSpinner",
+            "module": "/src/spinner/spinner.base.js"
+          },
+          "tagName": "fluent-spinner",
+          "customElement": true,
+          "members": [
             {
               "kind": "field",
               "name": "role",
@@ -9553,36 +8706,6 @@
               }
             }
           ],
-          "attributes": [
-            {
-              "name": "size",
-              "type": {
-                "text": "'small' | 'medium' | 'large' | 'extra-large' | 'tiny' | 'extra-small' | 'huge' | undefined"
-              },
-              "description": "The size of the spinner",
-              "fieldName": "size",
-              "parsedType": {
-                "text": "'small' | 'medium' | 'large' | 'extra-large' | 'tiny' | 'extra-small' | 'huge' | undefined"
-              }
-            },
-            {
-              "name": "appearance",
-              "type": {
-                "text": "'primary' | 'inverted' | undefined"
-              },
-              "description": "The appearance of the spinner",
-              "fieldName": "appearance",
-              "parsedType": {
-                "text": "'primary' | 'inverted' | undefined"
-              }
-            }
-          ],
-          "superclass": {
-            "name": "BaseSpinner",
-            "module": "/src/spinner/spinner.base.js"
-          },
-          "tagName": "fluent-spinner",
-          "customElement": true,
           "modulePath": "./dist/esm/spinner/spinner.js",
           "definitionPath": "./dist/esm/spinner/define.js",
           "cssProperties": [],
@@ -10105,30 +9228,6 @@
           "members": [
             {
               "kind": "field",
-              "name": "appearance",
-              "type": {
-                "text": "'subtle' | 'transparent' | undefined"
-              },
-              "privacy": "public",
-              "description": "appearance\nThere are two modes of appearance: transparent and subtle.",
-              "parsedType": {
-                "text": "'subtle' | 'transparent' | undefined"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "size",
-              "type": {
-                "text": "'small' | 'medium' | 'large' | undefined"
-              },
-              "privacy": "public",
-              "description": "size\ndefaults to medium.\nUsed to set the size of all the tab controls, which effects text size and margins. Three sizes: small, medium and large.",
-              "parsedType": {
-                "text": "'small' | 'medium' | 'large' | undefined"
-              }
-            },
-            {
-              "kind": "field",
               "name": "fg",
               "type": {
                 "text": "FocusGroup | undefined"
@@ -10349,8 +9448,8 @@
               "type": {
                 "text": "'subtle' | 'transparent' | undefined"
               },
-              "description": "appearance\nThere are two modes of appearance: transparent and subtle.",
-              "fieldName": "appearance",
+              "default": "transparent",
+              "description": "There are two modes of appearance: transparent and subtle.",
               "parsedType": {
                 "text": "'subtle' | 'transparent' | undefined"
               }
@@ -10360,8 +9459,7 @@
               "type": {
                 "text": "'small' | 'medium' | 'large' | undefined"
               },
-              "description": "size\ndefaults to medium.\nUsed to set the size of all the tab controls, which effects text size and margins. Three sizes: small, medium and large.",
-              "fieldName": "size",
+              "description": "Defaults to medium. Used to set the size of all the tab controls, which effects text size and margins. Three sizes: small, medium and large.",
               "parsedType": {
                 "text": "'small' | 'medium' | 'large' | undefined"
               }
@@ -10439,28 +9537,6 @@
                 "name": "BaseTextArea",
                 "module": "src/textarea/textarea.base.ts"
               }
-            },
-            {
-              "kind": "field",
-              "name": "appearance",
-              "type": {
-                "text": "'outline' | 'filled-darker' | 'filled-lighter'"
-              },
-              "privacy": "public",
-              "description": "Indicates the visual appearance of the element.",
-              "parsedType": {
-                "text": "'outline' | 'filled-darker' | 'filled-lighter'"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "block",
-              "type": {
-                "text": "boolean"
-              },
-              "privacy": "public",
-              "default": "false",
-              "description": "Indicates whether the textarea should be a block-level element."
             },
             {
               "kind": "field",
@@ -10638,20 +9714,6 @@
             },
             {
               "kind": "field",
-              "name": "displayShadow",
-              "type": {
-                "text": "boolean"
-              },
-              "privacy": "public",
-              "default": "false",
-              "description": "Indicates whether the element displays a box shadow. This only has effect when `appearance` is set to be `filled-darker` or `filled-lighter`.",
-              "inheritedFrom": {
-                "name": "BaseTextArea",
-                "module": "src/textarea/textarea.base.ts"
-              }
-            },
-            {
-              "kind": "field",
               "name": "initialForm",
               "type": {
                 "text": "string | undefined"
@@ -10784,50 +9846,6 @@
               "kind": "method",
               "name": "requiredChanged",
               "privacy": "protected",
-              "inheritedFrom": {
-                "name": "BaseTextArea",
-                "module": "src/textarea/textarea.base.ts"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "resize",
-              "type": {
-                "text": "'none' | 'horizontal' | 'vertical' | 'both'"
-              },
-              "privacy": "public",
-              "description": "Indicates whether the element can be resized by end users.",
-              "parsedType": {
-                "text": "'none' | 'horizontal' | 'vertical' | 'both'"
-              },
-              "inheritedFrom": {
-                "name": "BaseTextArea",
-                "module": "src/textarea/textarea.base.ts"
-              }
-            },
-            {
-              "kind": "method",
-              "name": "resizeChanged",
-              "privacy": "protected",
-              "return": {
-                "type": {
-                  "text": "void"
-                }
-              },
-              "parameters": [
-                {
-                  "name": "prev",
-                  "type": {
-                    "text": "TextAreaResize | undefined"
-                  }
-                },
-                {
-                  "name": "next",
-                  "type": {
-                    "text": "TextAreaResize | undefined"
-                  }
-                }
-              ],
               "inheritedFrom": {
                 "name": "BaseTextArea",
                 "module": "src/textarea/textarea.base.ts"
@@ -11060,12 +10078,23 @@
           ],
           "attributes": [
             {
+              "name": "size",
+              "type": {
+                "text": "'small' | 'medium' | 'large' | undefined"
+              },
+              "description": "Sets the size of the control.",
+              "fieldName": "size",
+              "parsedType": {
+                "text": "'small' | 'medium' | 'large' | undefined"
+              }
+            },
+            {
               "name": "appearance",
               "type": {
                 "text": "'outline' | 'filled-darker' | 'filled-lighter'"
               },
+              "default": "outline",
               "description": "Indicates the visual appearance of the element.",
-              "fieldName": "appearance",
               "parsedType": {
                 "text": "'outline' | 'filled-darker' | 'filled-lighter'"
               }
@@ -11076,19 +10105,7 @@
                 "text": "boolean"
               },
               "default": "false",
-              "description": "Indicates whether the textarea should be a block-level element.",
-              "fieldName": "block"
-            },
-            {
-              "name": "size",
-              "type": {
-                "text": "'small' | 'medium' | 'large' | undefined"
-              },
-              "description": "Sets the size of the control.",
-              "fieldName": "size",
-              "parsedType": {
-                "text": "'small' | 'medium' | 'large' | undefined"
-              }
+              "description": "Indicates whether the textarea should be a block-level element."
             },
             {
               "name": "autocomplete",
@@ -11138,19 +10155,6 @@
               "default": "false",
               "description": "Sets the element's disabled state.",
               "fieldName": "disabled",
-              "inheritedFrom": {
-                "name": "BaseTextArea",
-                "module": "src/textarea/textarea.base.ts"
-              }
-            },
-            {
-              "name": "display-shadow",
-              "type": {
-                "text": "boolean"
-              },
-              "default": "false",
-              "description": "Indicates whether the element displays a box shadow. This only has effect when `appearance` is set to be `filled-darker` or `filled-lighter`.",
-              "fieldName": "displayShadow",
               "inheritedFrom": {
                 "name": "BaseTextArea",
                 "module": "src/textarea/textarea.base.ts"
@@ -11243,21 +10247,6 @@
               }
             },
             {
-              "name": "resize",
-              "type": {
-                "text": "'none' | 'horizontal' | 'vertical' | 'both'"
-              },
-              "description": "Indicates whether the element can be resized by end users.",
-              "fieldName": "resize",
-              "parsedType": {
-                "text": "'none' | 'horizontal' | 'vertical' | 'both'"
-              },
-              "inheritedFrom": {
-                "name": "BaseTextArea",
-                "module": "src/textarea/textarea.base.ts"
-              }
-            },
-            {
               "name": "spellcheck",
               "type": {
                 "text": "boolean"
@@ -11265,6 +10254,33 @@
               "default": "false",
               "description": "Controls whether or not to enable spell checking for the input field, or if the default spell checking configuration should be used.",
               "fieldName": "spellcheck",
+              "inheritedFrom": {
+                "name": "BaseTextArea",
+                "module": "src/textarea/textarea.base.ts"
+              }
+            },
+            {
+              "name": "display-shadow",
+              "type": {
+                "text": "boolean"
+              },
+              "default": "false",
+              "description": "Indicates whether the element displays a box shadow. This only has effect when `appearance` is set to be `filled-darker` or `filled-lighter`.",
+              "inheritedFrom": {
+                "name": "BaseTextArea",
+                "module": "src/textarea/textarea.base.ts"
+              }
+            },
+            {
+              "name": "resize",
+              "type": {
+                "text": "'none' | 'horizontal' | 'vertical' | 'both'"
+              },
+              "default": "none",
+              "description": "Indicates whether the element can be resized by end users.",
+              "parsedType": {
+                "text": "'none' | 'horizontal' | 'vertical' | 'both'"
+              },
               "inheritedFrom": {
                 "name": "BaseTextArea",
                 "module": "src/textarea/textarea.base.ts"
@@ -11360,31 +10376,330 @@
           "kind": "class",
           "description": "A Text Input Custom HTML Element.\nBased on BaseTextInput and includes style and layout specific attributes",
           "name": "TextInput",
-          "members": [
+          "events": [
             {
-              "kind": "field",
+              "type": {
+                "text": "Event"
+              },
+              "description": "Fired when the input value is committed via a change event.",
+              "name": "change",
+              "inheritedFrom": {
+                "name": "BaseTextInput",
+                "module": "src/text-input/text-input.base.ts"
+              }
+            },
+            {
+              "type": {
+                "text": "Event"
+              },
+              "description": "Fires when the `select()` method is called.",
+              "name": "select",
+              "inheritedFrom": {
+                "name": "BaseTextInput",
+                "module": "src/text-input/text-input.base.ts"
+              }
+            }
+          ],
+          "attributes": [
+            {
               "name": "appearance",
               "type": {
                 "text": "'outline' | 'filled-darker' | 'filled-lighter' | 'underline' | undefined"
               },
-              "privacy": "public",
               "description": "Indicates the styled appearance of the element.",
               "parsedType": {
                 "text": "'outline' | 'filled-darker' | 'filled-lighter' | 'underline' | undefined"
               }
             },
             {
-              "kind": "field",
-              "name": "controlSize",
+              "name": "control-size",
               "type": {
                 "text": "'small' | 'medium' | 'large' | undefined"
               },
-              "privacy": "public",
               "description": "Sets the size of the control.",
               "parsedType": {
                 "text": "'small' | 'medium' | 'large' | undefined"
               }
             },
+            {
+              "name": "autocomplete",
+              "type": {
+                "text": "string | undefined"
+              },
+              "description": "Indicates the element's autocomplete state.",
+              "fieldName": "autocomplete",
+              "inheritedFrom": {
+                "name": "BaseTextInput",
+                "module": "src/text-input/text-input.base.ts"
+              }
+            },
+            {
+              "name": "current-value",
+              "type": {
+                "text": "string"
+              },
+              "description": "The current value of the input.",
+              "fieldName": "currentValue",
+              "inheritedFrom": {
+                "name": "BaseTextInput",
+                "module": "src/text-input/text-input.base.ts"
+              }
+            },
+            {
+              "name": "dirname",
+              "type": {
+                "text": "string | undefined"
+              },
+              "description": "Sets the directionality of the element to be submitted with form data.",
+              "fieldName": "dirname",
+              "inheritedFrom": {
+                "name": "BaseTextInput",
+                "module": "src/text-input/text-input.base.ts"
+              }
+            },
+            {
+              "name": "disabled",
+              "type": {
+                "text": "boolean | undefined"
+              },
+              "description": "Sets the element's disabled state.",
+              "fieldName": "disabled",
+              "inheritedFrom": {
+                "name": "BaseTextInput",
+                "module": "src/text-input/text-input.base.ts"
+              }
+            },
+            {
+              "name": "form",
+              "type": {
+                "text": "string | undefined"
+              },
+              "description": "The id of a form to associate the element to.",
+              "fieldName": "formAttribute",
+              "inheritedFrom": {
+                "name": "BaseTextInput",
+                "module": "src/text-input/text-input.base.ts"
+              }
+            },
+            {
+              "name": "value",
+              "type": {
+                "text": "string"
+              },
+              "description": "The initial value of the input.",
+              "fieldName": "initialValue",
+              "inheritedFrom": {
+                "name": "BaseTextInput",
+                "module": "src/text-input/text-input.base.ts"
+              }
+            },
+            {
+              "name": "list",
+              "type": {
+                "text": "string"
+              },
+              "description": "Allows associating a `<datalist>` to the element by ID.",
+              "fieldName": "list",
+              "inheritedFrom": {
+                "name": "BaseTextInput",
+                "module": "src/text-input/text-input.base.ts"
+              }
+            },
+            {
+              "name": "maxlength",
+              "type": {
+                "text": "number"
+              },
+              "description": "The maximum number of characters a user can enter.",
+              "fieldName": "maxlength",
+              "inheritedFrom": {
+                "name": "BaseTextInput",
+                "module": "src/text-input/text-input.base.ts"
+              }
+            },
+            {
+              "name": "minlength",
+              "type": {
+                "text": "number"
+              },
+              "description": "The minimum number of characters a user can enter.",
+              "fieldName": "minlength",
+              "inheritedFrom": {
+                "name": "BaseTextInput",
+                "module": "src/text-input/text-input.base.ts"
+              }
+            },
+            {
+              "name": "multiple",
+              "type": {
+                "text": "boolean"
+              },
+              "description": "Indicates that a comma-separated list of email addresses can be entered. This attribute is only valid when `type=\"email\"`.",
+              "fieldName": "multiple",
+              "inheritedFrom": {
+                "name": "BaseTextInput",
+                "module": "src/text-input/text-input.base.ts"
+              }
+            },
+            {
+              "name": "name",
+              "type": {
+                "text": "string"
+              },
+              "description": "The name of the element. This element's value will be surfaced during form submission under the provided name.",
+              "fieldName": "name",
+              "inheritedFrom": {
+                "name": "BaseTextInput",
+                "module": "src/text-input/text-input.base.ts"
+              }
+            },
+            {
+              "name": "pattern",
+              "type": {
+                "text": "string"
+              },
+              "description": "A regular expression that the value must match to pass validation.",
+              "fieldName": "pattern",
+              "inheritedFrom": {
+                "name": "BaseTextInput",
+                "module": "src/text-input/text-input.base.ts"
+              }
+            },
+            {
+              "name": "placeholder",
+              "type": {
+                "text": "string"
+              },
+              "description": "Sets the placeholder value of the element, generally used to provide a hint to the user.",
+              "fieldName": "placeholder",
+              "inheritedFrom": {
+                "name": "BaseTextInput",
+                "module": "src/text-input/text-input.base.ts"
+              }
+            },
+            {
+              "name": "readonly",
+              "type": {
+                "text": "boolean | undefined"
+              },
+              "description": "When true, the control will be immutable by user interaction.",
+              "fieldName": "readOnly",
+              "inheritedFrom": {
+                "name": "BaseTextInput",
+                "module": "src/text-input/text-input.base.ts"
+              }
+            },
+            {
+              "name": "required",
+              "type": {
+                "text": "boolean"
+              },
+              "description": "The element's required attribute.",
+              "fieldName": "required",
+              "inheritedFrom": {
+                "name": "BaseTextInput",
+                "module": "src/text-input/text-input.base.ts"
+              }
+            },
+            {
+              "name": "size",
+              "type": {
+                "text": "number"
+              },
+              "description": "Sets the width of the element to a specified number of characters.",
+              "fieldName": "size",
+              "inheritedFrom": {
+                "name": "BaseTextInput",
+                "module": "src/text-input/text-input.base.ts"
+              }
+            },
+            {
+              "name": "spellcheck",
+              "type": {
+                "text": "boolean"
+              },
+              "description": "Controls whether or not to enable spell checking for the input field, or if the default spell checking configuration should be used.",
+              "fieldName": "spellcheck",
+              "inheritedFrom": {
+                "name": "BaseTextInput",
+                "module": "src/text-input/text-input.base.ts"
+              }
+            },
+            {
+              "name": "type",
+              "type": {
+                "text": "'email' | 'password' | 'tel' | 'text' | 'url'"
+              },
+              "description": "Allows setting a type or mode of text.",
+              "fieldName": "type",
+              "parsedType": {
+                "text": "'email' | 'password' | 'tel' | 'text' | 'url'"
+              },
+              "inheritedFrom": {
+                "name": "BaseTextInput",
+                "module": "src/text-input/text-input.base.ts"
+              }
+            }
+          ],
+          "superclass": {
+            "name": "BaseTextInput",
+            "module": "/src/text-input/text-input.base.js"
+          },
+          "tagName": "fluent-text-input",
+          "customElement": true,
+          "slots": [
+            {
+              "description": "Content which can be provided before the input",
+              "name": "start",
+              "inheritedFrom": {
+                "name": "BaseTextInput",
+                "module": "src/text-input/text-input.base.ts"
+              }
+            },
+            {
+              "description": "Content which can be provided after the input",
+              "name": "end",
+              "inheritedFrom": {
+                "name": "BaseTextInput",
+                "module": "src/text-input/text-input.base.ts"
+              }
+            },
+            {
+              "description": "The default slot for button content",
+              "name": "",
+              "inheritedFrom": {
+                "name": "BaseTextInput",
+                "module": "src/text-input/text-input.base.ts"
+              }
+            }
+          ],
+          "cssParts": [
+            {
+              "description": "The internal `<label>` element",
+              "name": "label",
+              "inheritedFrom": {
+                "name": "BaseTextInput",
+                "module": "src/text-input/text-input.base.ts"
+              }
+            },
+            {
+              "description": "the root container for the internal control",
+              "name": "root",
+              "inheritedFrom": {
+                "name": "BaseTextInput",
+                "module": "src/text-input/text-input.base.ts"
+              }
+            },
+            {
+              "description": "The internal `<input>` control",
+              "name": "control",
+              "inheritedFrom": {
+                "name": "BaseTextInput",
+                "module": "src/text-input/text-input.base.ts"
+              }
+            }
+          ],
+          "members": [
             {
               "kind": "field",
               "name": "autocomplete",
@@ -11801,331 +11116,6 @@
               }
             }
           ],
-          "events": [
-            {
-              "type": {
-                "text": "Event"
-              },
-              "description": "Fired when the input value is committed via a change event.",
-              "name": "change",
-              "inheritedFrom": {
-                "name": "BaseTextInput",
-                "module": "src/text-input/text-input.base.ts"
-              }
-            },
-            {
-              "type": {
-                "text": "Event"
-              },
-              "description": "Fires when the `select()` method is called.",
-              "name": "select",
-              "inheritedFrom": {
-                "name": "BaseTextInput",
-                "module": "src/text-input/text-input.base.ts"
-              }
-            }
-          ],
-          "attributes": [
-            {
-              "name": "appearance",
-              "type": {
-                "text": "'outline' | 'filled-darker' | 'filled-lighter' | 'underline' | undefined"
-              },
-              "description": "Indicates the styled appearance of the element.",
-              "fieldName": "appearance",
-              "parsedType": {
-                "text": "'outline' | 'filled-darker' | 'filled-lighter' | 'underline' | undefined"
-              }
-            },
-            {
-              "name": "control-size",
-              "type": {
-                "text": "'small' | 'medium' | 'large' | undefined"
-              },
-              "description": "Sets the size of the control.",
-              "fieldName": "controlSize",
-              "parsedType": {
-                "text": "'small' | 'medium' | 'large' | undefined"
-              }
-            },
-            {
-              "name": "autocomplete",
-              "type": {
-                "text": "string | undefined"
-              },
-              "description": "Indicates the element's autocomplete state.",
-              "fieldName": "autocomplete",
-              "inheritedFrom": {
-                "name": "BaseTextInput",
-                "module": "src/text-input/text-input.base.ts"
-              }
-            },
-            {
-              "name": "current-value",
-              "type": {
-                "text": "string"
-              },
-              "description": "The current value of the input.",
-              "fieldName": "currentValue",
-              "inheritedFrom": {
-                "name": "BaseTextInput",
-                "module": "src/text-input/text-input.base.ts"
-              }
-            },
-            {
-              "name": "dirname",
-              "type": {
-                "text": "string | undefined"
-              },
-              "description": "Sets the directionality of the element to be submitted with form data.",
-              "fieldName": "dirname",
-              "inheritedFrom": {
-                "name": "BaseTextInput",
-                "module": "src/text-input/text-input.base.ts"
-              }
-            },
-            {
-              "name": "disabled",
-              "type": {
-                "text": "boolean | undefined"
-              },
-              "description": "Sets the element's disabled state.",
-              "fieldName": "disabled",
-              "inheritedFrom": {
-                "name": "BaseTextInput",
-                "module": "src/text-input/text-input.base.ts"
-              }
-            },
-            {
-              "name": "form",
-              "type": {
-                "text": "string | undefined"
-              },
-              "description": "The id of a form to associate the element to.",
-              "fieldName": "formAttribute",
-              "inheritedFrom": {
-                "name": "BaseTextInput",
-                "module": "src/text-input/text-input.base.ts"
-              }
-            },
-            {
-              "name": "value",
-              "type": {
-                "text": "string"
-              },
-              "description": "The initial value of the input.",
-              "fieldName": "initialValue",
-              "inheritedFrom": {
-                "name": "BaseTextInput",
-                "module": "src/text-input/text-input.base.ts"
-              }
-            },
-            {
-              "name": "list",
-              "type": {
-                "text": "string"
-              },
-              "description": "Allows associating a `<datalist>` to the element by ID.",
-              "fieldName": "list",
-              "inheritedFrom": {
-                "name": "BaseTextInput",
-                "module": "src/text-input/text-input.base.ts"
-              }
-            },
-            {
-              "name": "maxlength",
-              "type": {
-                "text": "number"
-              },
-              "description": "The maximum number of characters a user can enter.",
-              "fieldName": "maxlength",
-              "inheritedFrom": {
-                "name": "BaseTextInput",
-                "module": "src/text-input/text-input.base.ts"
-              }
-            },
-            {
-              "name": "minlength",
-              "type": {
-                "text": "number"
-              },
-              "description": "The minimum number of characters a user can enter.",
-              "fieldName": "minlength",
-              "inheritedFrom": {
-                "name": "BaseTextInput",
-                "module": "src/text-input/text-input.base.ts"
-              }
-            },
-            {
-              "name": "multiple",
-              "type": {
-                "text": "boolean"
-              },
-              "description": "Indicates that a comma-separated list of email addresses can be entered. This attribute is only valid when `type=\"email\"`.",
-              "fieldName": "multiple",
-              "inheritedFrom": {
-                "name": "BaseTextInput",
-                "module": "src/text-input/text-input.base.ts"
-              }
-            },
-            {
-              "name": "name",
-              "type": {
-                "text": "string"
-              },
-              "description": "The name of the element. This element's value will be surfaced during form submission under the provided name.",
-              "fieldName": "name",
-              "inheritedFrom": {
-                "name": "BaseTextInput",
-                "module": "src/text-input/text-input.base.ts"
-              }
-            },
-            {
-              "name": "pattern",
-              "type": {
-                "text": "string"
-              },
-              "description": "A regular expression that the value must match to pass validation.",
-              "fieldName": "pattern",
-              "inheritedFrom": {
-                "name": "BaseTextInput",
-                "module": "src/text-input/text-input.base.ts"
-              }
-            },
-            {
-              "name": "placeholder",
-              "type": {
-                "text": "string"
-              },
-              "description": "Sets the placeholder value of the element, generally used to provide a hint to the user.",
-              "fieldName": "placeholder",
-              "inheritedFrom": {
-                "name": "BaseTextInput",
-                "module": "src/text-input/text-input.base.ts"
-              }
-            },
-            {
-              "name": "readonly",
-              "type": {
-                "text": "boolean | undefined"
-              },
-              "description": "When true, the control will be immutable by user interaction.",
-              "fieldName": "readOnly",
-              "inheritedFrom": {
-                "name": "BaseTextInput",
-                "module": "src/text-input/text-input.base.ts"
-              }
-            },
-            {
-              "name": "required",
-              "type": {
-                "text": "boolean"
-              },
-              "description": "The element's required attribute.",
-              "fieldName": "required",
-              "inheritedFrom": {
-                "name": "BaseTextInput",
-                "module": "src/text-input/text-input.base.ts"
-              }
-            },
-            {
-              "name": "size",
-              "type": {
-                "text": "number"
-              },
-              "description": "Sets the width of the element to a specified number of characters.",
-              "fieldName": "size",
-              "inheritedFrom": {
-                "name": "BaseTextInput",
-                "module": "src/text-input/text-input.base.ts"
-              }
-            },
-            {
-              "name": "spellcheck",
-              "type": {
-                "text": "boolean"
-              },
-              "description": "Controls whether or not to enable spell checking for the input field, or if the default spell checking configuration should be used.",
-              "fieldName": "spellcheck",
-              "inheritedFrom": {
-                "name": "BaseTextInput",
-                "module": "src/text-input/text-input.base.ts"
-              }
-            },
-            {
-              "name": "type",
-              "type": {
-                "text": "'email' | 'password' | 'tel' | 'text' | 'url'"
-              },
-              "description": "Allows setting a type or mode of text.",
-              "fieldName": "type",
-              "parsedType": {
-                "text": "'email' | 'password' | 'tel' | 'text' | 'url'"
-              },
-              "inheritedFrom": {
-                "name": "BaseTextInput",
-                "module": "src/text-input/text-input.base.ts"
-              }
-            }
-          ],
-          "superclass": {
-            "name": "BaseTextInput",
-            "module": "/src/text-input/text-input.base.js"
-          },
-          "tagName": "fluent-text-input",
-          "customElement": true,
-          "slots": [
-            {
-              "description": "Content which can be provided before the input",
-              "name": "start",
-              "inheritedFrom": {
-                "name": "BaseTextInput",
-                "module": "src/text-input/text-input.base.ts"
-              }
-            },
-            {
-              "description": "Content which can be provided after the input",
-              "name": "end",
-              "inheritedFrom": {
-                "name": "BaseTextInput",
-                "module": "src/text-input/text-input.base.ts"
-              }
-            },
-            {
-              "description": "The default slot for button content",
-              "name": "",
-              "inheritedFrom": {
-                "name": "BaseTextInput",
-                "module": "src/text-input/text-input.base.ts"
-              }
-            }
-          ],
-          "cssParts": [
-            {
-              "description": "The internal `<label>` element",
-              "name": "label",
-              "inheritedFrom": {
-                "name": "BaseTextInput",
-                "module": "src/text-input/text-input.base.ts"
-              }
-            },
-            {
-              "description": "the root container for the internal control",
-              "name": "root",
-              "inheritedFrom": {
-                "name": "BaseTextInput",
-                "module": "src/text-input/text-input.base.ts"
-              }
-            },
-            {
-              "description": "The internal `<input>` control",
-              "name": "control",
-              "inheritedFrom": {
-                "name": "BaseTextInput",
-                "module": "src/text-input/text-input.base.ts"
-              }
-            }
-          ],
           "modulePath": "./dist/esm/text-input/text-input.js",
           "definitionPath": "./dist/esm/text-input/define.js",
           "cssProperties": [],
@@ -12147,116 +11137,6 @@
               "name": ""
             }
           ],
-          "members": [
-            {
-              "kind": "field",
-              "name": "nowrap",
-              "type": {
-                "text": "boolean"
-              },
-              "default": "false",
-              "description": "The text will not wrap\nNOTE: In Fluent UI React v9 this is \"wrap\"\nBoolean attributes which default to true in HTML can't be switched off in the DOM",
-              "privacy": "public"
-            },
-            {
-              "kind": "field",
-              "name": "truncate",
-              "type": {
-                "text": "boolean"
-              },
-              "default": "false",
-              "description": "The text truncates",
-              "privacy": "public"
-            },
-            {
-              "kind": "field",
-              "name": "italic",
-              "type": {
-                "text": "boolean"
-              },
-              "default": "false",
-              "description": "The text style is italic",
-              "privacy": "public"
-            },
-            {
-              "kind": "field",
-              "name": "underline",
-              "type": {
-                "text": "boolean"
-              },
-              "default": "false",
-              "description": "The text style is underline",
-              "privacy": "public"
-            },
-            {
-              "kind": "field",
-              "name": "strikethrough",
-              "type": {
-                "text": "boolean"
-              },
-              "default": "false",
-              "description": "The text style is strikethrough",
-              "privacy": "public"
-            },
-            {
-              "kind": "field",
-              "name": "block",
-              "type": {
-                "text": "boolean"
-              },
-              "default": "false",
-              "description": "An text can take up the width of its container.",
-              "privacy": "public"
-            },
-            {
-              "kind": "field",
-              "name": "size",
-              "type": {
-                "text": "'100' | '200' | '300' | '400' | '500' | '600' | '700' | '800' | '900' | '1000' | undefined"
-              },
-              "description": "THe Text size",
-              "privacy": "public",
-              "parsedType": {
-                "text": "'100' | '200' | '300' | '400' | '500' | '600' | '700' | '800' | '900' | '1000' | undefined"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "font",
-              "type": {
-                "text": "'base' | 'numeric' | 'monospace' | undefined"
-              },
-              "description": "THe Text font",
-              "privacy": "public",
-              "parsedType": {
-                "text": "'base' | 'numeric' | 'monospace' | undefined"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "weight",
-              "type": {
-                "text": "'medium' | 'regular' | 'semibold' | 'bold' | undefined"
-              },
-              "description": "The Text weight",
-              "privacy": "public",
-              "parsedType": {
-                "text": "'medium' | 'regular' | 'semibold' | 'bold' | undefined"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "align",
-              "type": {
-                "text": "'start' | 'end' | 'center' | 'justify' | undefined"
-              },
-              "description": "The Text alignment",
-              "privacy": "public",
-              "parsedType": {
-                "text": "'start' | 'end' | 'center' | 'justify' | undefined"
-              }
-            }
-          ],
           "attributes": [
             {
               "name": "nowrap",
@@ -12264,8 +11144,7 @@
                 "text": "boolean"
               },
               "default": "false",
-              "description": "The text will not wrap\nNOTE: In Fluent UI React v9 this is \"wrap\"\nBoolean attributes which default to true in HTML can't be switched off in the DOM",
-              "fieldName": "nowrap"
+              "description": "The text will not wrap. In Fluent UI React v9 this is \"wrap\"; boolean attributes which default to true in HTML can't be switched off in the DOM."
             },
             {
               "name": "truncate",
@@ -12273,8 +11152,7 @@
                 "text": "boolean"
               },
               "default": "false",
-              "description": "The text truncates",
-              "fieldName": "truncate"
+              "description": "The text truncates."
             },
             {
               "name": "italic",
@@ -12282,8 +11160,7 @@
                 "text": "boolean"
               },
               "default": "false",
-              "description": "The text style is italic",
-              "fieldName": "italic"
+              "description": "The text style is italic."
             },
             {
               "name": "underline",
@@ -12291,8 +11168,7 @@
                 "text": "boolean"
               },
               "default": "false",
-              "description": "The text style is underline",
-              "fieldName": "underline"
+              "description": "The text style is underlined."
             },
             {
               "name": "strikethrough",
@@ -12300,8 +11176,7 @@
                 "text": "boolean"
               },
               "default": "false",
-              "description": "The text style is strikethrough",
-              "fieldName": "strikethrough"
+              "description": "The text style has a strikethrough."
             },
             {
               "name": "block",
@@ -12309,16 +11184,14 @@
                 "text": "boolean"
               },
               "default": "false",
-              "description": "An text can take up the width of its container.",
-              "fieldName": "block"
+              "description": "The text can take up the width of its container."
             },
             {
               "name": "size",
               "type": {
                 "text": "'100' | '200' | '300' | '400' | '500' | '600' | '700' | '800' | '900' | '1000' | undefined"
               },
-              "description": "THe Text size",
-              "fieldName": "size",
+              "description": "The text size.",
               "parsedType": {
                 "text": "'100' | '200' | '300' | '400' | '500' | '600' | '700' | '800' | '900' | '1000' | undefined"
               }
@@ -12328,8 +11201,7 @@
               "type": {
                 "text": "'base' | 'numeric' | 'monospace' | undefined"
               },
-              "description": "THe Text font",
-              "fieldName": "font",
+              "description": "The text font.",
               "parsedType": {
                 "text": "'base' | 'numeric' | 'monospace' | undefined"
               }
@@ -12339,8 +11211,7 @@
               "type": {
                 "text": "'medium' | 'regular' | 'semibold' | 'bold' | undefined"
               },
-              "description": "The Text weight",
-              "fieldName": "weight",
+              "description": "The text weight.",
               "parsedType": {
                 "text": "'medium' | 'regular' | 'semibold' | 'bold' | undefined"
               }
@@ -12350,8 +11221,7 @@
               "type": {
                 "text": "'start' | 'end' | 'center' | 'justify' | undefined"
               },
-              "description": "The Text alignment",
-              "fieldName": "align",
+              "description": "The text alignment.",
               "parsedType": {
                 "text": "'start' | 'end' | 'center' | 'justify' | undefined"
               }
@@ -12409,68 +11279,6 @@
               "inheritedFrom": {
                 "name": "BaseButton",
                 "module": "src/button/button.base.ts"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "appearance",
-              "type": {
-                "text": "'primary' | 'outline' | 'subtle' | 'transparent' | undefined"
-              },
-              "privacy": "public",
-              "description": "Indicates the styled appearance of the button.",
-              "parsedType": {
-                "text": "'primary' | 'outline' | 'subtle' | 'transparent' | undefined"
-              },
-              "inheritedFrom": {
-                "name": "Button",
-                "module": "src/button/button.ts"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "shape",
-              "type": {
-                "text": "'circular' | 'rounded' | 'square' | undefined"
-              },
-              "privacy": "public",
-              "description": "The shape of the button.",
-              "parsedType": {
-                "text": "'circular' | 'rounded' | 'square' | undefined"
-              },
-              "inheritedFrom": {
-                "name": "Button",
-                "module": "src/button/button.ts"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "size",
-              "type": {
-                "text": "'small' | 'medium' | 'large' | undefined"
-              },
-              "privacy": "public",
-              "description": "The size of the button.",
-              "parsedType": {
-                "text": "'small' | 'medium' | 'large' | undefined"
-              },
-              "inheritedFrom": {
-                "name": "Button",
-                "module": "src/button/button.ts"
-              }
-            },
-            {
-              "kind": "field",
-              "name": "iconOnly",
-              "type": {
-                "text": "boolean"
-              },
-              "privacy": "public",
-              "default": "false",
-              "description": "Indicates that the button should only display as an icon with no text content.",
-              "inheritedFrom": {
-                "name": "Button",
-                "module": "src/button/button.ts"
               }
             },
             {
@@ -12755,7 +11563,6 @@
                 "text": "'primary' | 'outline' | 'subtle' | 'transparent' | undefined"
               },
               "description": "Indicates the styled appearance of the button.",
-              "fieldName": "appearance",
               "parsedType": {
                 "text": "'primary' | 'outline' | 'subtle' | 'transparent' | undefined"
               },
@@ -12770,7 +11577,6 @@
                 "text": "'circular' | 'rounded' | 'square' | undefined"
               },
               "description": "The shape of the button.",
-              "fieldName": "shape",
               "parsedType": {
                 "text": "'circular' | 'rounded' | 'square' | undefined"
               },
@@ -12785,7 +11591,6 @@
                 "text": "'small' | 'medium' | 'large' | undefined"
               },
               "description": "The size of the button.",
-              "fieldName": "size",
               "parsedType": {
                 "text": "'small' | 'medium' | 'large' | undefined"
               },
@@ -12801,7 +11606,6 @@
               },
               "default": "false",
               "description": "Indicates that the button should only display as an icon with no text content.",
-              "fieldName": "iconOnly",
               "inheritedFrom": {
                 "name": "Button",
                 "module": "src/button/button.ts"
@@ -13040,12 +11844,12 @@
               "kind": "field",
               "name": "positioning",
               "type": {
-                "text": "'block-start span-inline-end' | 'block-start' | 'block-start span-inline-start' | 'block-end span-inline-end' | 'block-end' | 'block-end span-inline-start' | 'inline-start span-block-end' | 'inline-start' | 'inline-start span-block-start' | 'inline-end span-block-end' | 'inline-end' | 'inline-end span-block-start' | undefined"
+                "text": "'above' | 'after' | 'before' | 'above-start' | 'above-end' | 'below-start' | 'below' | 'below-end' | 'before-top' | 'before-bottom' | 'after-top' | 'after-bottom' | undefined"
               },
               "privacy": "public",
               "description": "Set the positioning of the tooltip",
               "parsedType": {
-                "text": "'block-start span-inline-end' | 'block-start' | 'block-start span-inline-start' | 'block-end span-inline-end' | 'block-end' | 'block-end span-inline-start' | 'inline-start span-block-end' | 'inline-start' | 'inline-start span-block-start' | 'inline-end span-block-end' | 'inline-end' | 'inline-end span-block-start' | undefined"
+                "text": "'above' | 'after' | 'before' | 'above-start' | 'above-end' | 'below-start' | 'below' | 'below-end' | 'before-top' | 'before-bottom' | 'after-top' | 'after-bottom' | undefined"
               }
             },
             {
@@ -13111,12 +11915,12 @@
             {
               "name": "positioning",
               "type": {
-                "text": "'block-start span-inline-end' | 'block-start' | 'block-start span-inline-start' | 'block-end span-inline-end' | 'block-end' | 'block-end span-inline-start' | 'inline-start span-block-end' | 'inline-start' | 'inline-start span-block-start' | 'inline-end span-block-end' | 'inline-end' | 'inline-end span-block-start' | undefined"
+                "text": "'above' | 'after' | 'before' | 'above-start' | 'above-end' | 'below-start' | 'below' | 'below-end' | 'before-top' | 'before-bottom' | 'after-top' | 'after-bottom' | undefined"
               },
               "description": "Set the positioning of the tooltip",
               "fieldName": "positioning",
               "parsedType": {
-                "text": "'block-start span-inline-end' | 'block-start' | 'block-start span-inline-start' | 'block-end span-inline-end' | 'block-end' | 'block-end span-inline-start' | 'inline-start span-block-end' | 'inline-start' | 'inline-start span-block-start' | 'inline-end span-block-end' | 'inline-end' | 'inline-end span-block-start' | undefined"
+                "text": "'above' | 'after' | 'before' | 'above-start' | 'above-end' | 'below-start' | 'below' | 'below-end' | 'before-top' | 'before-bottom' | 'after-top' | 'after-bottom' | undefined"
               }
             },
             {
