@@ -120,7 +120,7 @@ Module Contents
    .. py:attribute:: schema
 
 
-.. py:class:: FluentAvatar(*children: spaday.component.Child, key: str | None = None, active: Literal['active', 'inactive'] | None = None, shape: Literal['circular', 'square'] | None = None, appearance: Literal['ring', 'shadow', 'ring-shadow'] | None = None, size: Any = None, color: Literal['dark-red', 'cranberry', 'red', 'pumpkin', 'peach', 'marigold', 'gold', 'brass', 'brown', 'forest', 'seafoam', 'dark-green', 'light-teal', 'teal', 'steel', 'blue', 'royal-blue', 'cornflower', 'navy', 'lavender', 'purple', 'grape', 'lilac', 'pink', 'magenta', 'plum', 'beige', 'mink', 'platinum', 'anchor', 'neutral', 'brand', 'colorful'] | None = None, color_id: Literal['dark-red', 'cranberry', 'red', 'pumpkin', 'peach', 'marigold', 'gold', 'brass', 'brown', 'forest', 'seafoam', 'dark-green', 'light-teal', 'teal', 'steel', 'blue', 'royal-blue', 'cornflower', 'navy', 'lavender', 'purple', 'grape', 'lilac', 'pink', 'magenta', 'plum', 'beige', 'mink', 'platinum', 'anchor'] | None = None, name: str | None = None, initials: str | None = None, **props: Any)
+.. py:class:: FluentAvatar(*children: spaday.component.Child, key: str | None = None, size: Any = None, color: Literal['dark-red', 'cranberry', 'red', 'pumpkin', 'peach', 'marigold', 'gold', 'brass', 'brown', 'forest', 'seafoam', 'dark-green', 'light-teal', 'teal', 'steel', 'blue', 'royal-blue', 'cornflower', 'navy', 'lavender', 'purple', 'grape', 'lilac', 'pink', 'magenta', 'plum', 'beige', 'mink', 'platinum', 'anchor', 'neutral', 'brand', 'colorful'] | None = None, color_id: Literal['dark-red', 'cranberry', 'red', 'pumpkin', 'peach', 'marigold', 'gold', 'brass', 'brown', 'forest', 'seafoam', 'dark-green', 'light-teal', 'teal', 'steel', 'blue', 'royal-blue', 'cornflower', 'navy', 'lavender', 'purple', 'grape', 'lilac', 'pink', 'magenta', 'plum', 'beige', 'mink', 'platinum', 'anchor'] | None = None, active: Literal['active', 'inactive'] | None = None, shape: Literal['circular', 'square'] | None = None, appearance: Literal['ring', 'shadow', 'ring-shadow'] | None = None, name: str | None = None, initials: str | None = None, **props: Any)
 
    Bases: :py:obj:`spaday.component.Component`
 
@@ -248,7 +248,7 @@ Module Contents
    .. py:attribute:: schema
 
 
-.. py:class:: FluentDrawer(*children: spaday.component.Child, key: str | None = None, type: Literal['inline', 'modal', 'non-modal'] | None = None, position: Literal['start', 'end'] | None = None, size: Literal['small', 'medium', 'large', 'full'] | None = None, ariaDescribedby: Any = None, ariaLabelledby: Any = None, aria_labelledby: str | None = None, aria_describedby: str | None = None, **props: Any)
+.. py:class:: FluentDrawer(*children: spaday.component.Child, key: str | None = None, type: Literal['inline', 'modal', 'non-modal'] | None = None, ariaDescribedby: Any = None, ariaLabelledby: Any = None, aria_labelledby: str | None = None, aria_describedby: str | None = None, position: Literal['start', 'end'] | None = None, size: Literal['small', 'medium', 'large', 'full'] | None = None, **props: Any)
 
    Bases: :py:obj:`spaday.component.Component`
 
@@ -280,7 +280,7 @@ Module Contents
    .. py:attribute:: schema
 
 
-.. py:class:: FluentOption(*children: spaday.component.Child, key: str | None = None, selected: bool | None = None, disabled: bool | None = None, form: str | None = None, freeform: bool | None = None, id: str | None = None, value: str | None = None, name: str | None = None, text: str | None = None, **props: Any)
+.. py:class:: FluentOption(*children: spaday.component.Child, key: str | None = None, selected: bool | None = None, disabled: bool | None = None, form: str | None = None, freeform: bool | None = None, id: str | None = None, value: str | None = None, name: str | None = None, text: str | None = None, active: bool | None = None, **props: Any)
 
    Bases: :py:obj:`spaday.component.Component`
 
@@ -312,7 +312,7 @@ Module Contents
    .. py:attribute:: schema
 
 
-.. py:class:: FluentDropdown(*children: spaday.component.Child, key: str | None = None, appearance: str | None = None, size: Literal['small', 'medium', 'large'] | None = None, aria_labelledby: str | None = None, disabled: bool | None = None, id: str | None = None, value: str | None = None, multiple: bool | None = None, name: str | None = None, placeholder: str | None = None, required: bool | None = None, type: Literal['combobox', 'dropdown', 'select'] | None = None, **props: Any)
+.. py:class:: FluentDropdown(*children: spaday.component.Child, key: str | None = None, appearance: Literal['outline', 'transparent', 'filled-darker', 'filled-lighter'] | None = None, size: Literal['small', 'medium', 'large'] | None = None, aria_labelledby: str | None = None, disabled: bool | None = None, id: str | None = None, value: str | None = None, multiple: bool | None = None, name: str | None = None, placeholder: str | None = None, required: bool | None = None, type: Literal['combobox', 'dropdown', 'select'] | None = None, **props: Any)
 
    Bases: :py:obj:`spaday.component.Component`
 
@@ -360,7 +360,7 @@ Module Contents
    .. py:attribute:: schema
 
 
-.. py:class:: FluentLabel(*children: spaday.component.Child, key: str | None = None, size: Literal['small', 'medium', 'large'] | None = None, weight: Literal['regular', 'semibold'] | None = None, disabled: bool | None = None, required: bool | None = None, **props: Any)
+.. py:class:: FluentLabel(*children: spaday.component.Child, key: str | None = None, required: bool | None = None, size: Literal['small', 'medium', 'large'] | None = None, weight: Literal['regular', 'semibold'] | None = None, disabled: bool | None = None, **props: Any)
 
    Bases: :py:obj:`spaday.component.Component`
 
@@ -472,7 +472,7 @@ Module Contents
    .. py:attribute:: schema
 
 
-.. py:class:: FluentProgressBar(*children: spaday.component.Child, key: str | None = None, thickness: Literal['medium', 'large'] | None = None, shape: Literal['rounded', 'square'] | None = None, validation_state: Literal['success', 'warning', 'error'] | None = None, value: float | None = None, min: float | None = None, max: float | None = None, **props: Any)
+.. py:class:: FluentProgressBar(*children: spaday.component.Child, key: str | None = None, thickness: Literal['medium', 'large'] | None = None, shape: Literal['rounded', 'square'] | None = None, value: float | None = None, min: float | None = None, max: float | None = None, validation_state: Literal['success', 'warning', 'error'] | None = None, **props: Any)
 
    Bases: :py:obj:`spaday.component.Component`
 
@@ -536,7 +536,7 @@ Module Contents
    .. py:attribute:: schema
 
 
-.. py:class:: FluentSlider(*children: spaday.component.Child, key: str | None = None, size: Literal['small', 'medium'] | None = None, value: str | None = None, disabled: bool | None = None, min: str | None = None, max: str | None = None, step: str | None = None, orientation: Literal['horizontal', 'vertical'] | None = None, mode: Literal['single-value'] | None = None, **props: Any)
+.. py:class:: FluentSlider(*children: spaday.component.Child, key: str | None = None, value: str | None = None, disabled: bool | None = None, min: str | None = None, max: str | None = None, step: str | None = None, orientation: Literal['horizontal', 'vertical'] | None = None, mode: Literal['single-value'] | None = None, size: Literal['small', 'medium'] | None = None, **props: Any)
 
    Bases: :py:obj:`spaday.component.Component`
 
@@ -552,7 +552,7 @@ Module Contents
    .. py:attribute:: schema
 
 
-.. py:class:: FluentSpinner(*children: spaday.component.Child, key: str | None = None, size: Literal['small', 'medium', 'large', 'extra-large', 'tiny', 'extra-small', 'huge'] | None = None, appearance: Literal['primary', 'inverted'] | None = None, **props: Any)
+.. py:class:: FluentSpinner(*children: spaday.component.Child, key: str | None = None, appearance: Literal['primary', 'inverted'] | None = None, size: Literal['small', 'medium', 'large', 'extra-large', 'tiny', 'extra-small', 'huge'] | None = None, **props: Any)
 
    Bases: :py:obj:`spaday.component.Component`
 
@@ -616,7 +616,7 @@ Module Contents
    .. py:attribute:: schema
 
 
-.. py:class:: FluentTextarea(*children: spaday.component.Child, key: str | None = None, appearance: Literal['outline', 'filled-darker', 'filled-lighter'] | None = None, block: bool | None = None, size: Literal['small', 'medium', 'large'] | None = None, autocomplete: Literal['on', 'off'] | None = None, auto_resize: bool | None = None, dirname: str | None = None, disabled: bool | None = None, display_shadow: bool | None = None, form: str | None = None, maxlength: float | None = None, minlength: float | None = None, name: str | None = None, placeholder: str | None = None, readonly: bool | None = None, required: bool | None = None, resize: Literal['none', 'horizontal', 'vertical', 'both'] | None = None, spellcheck: bool | None = None, **props: Any)
+.. py:class:: FluentTextarea(*children: spaday.component.Child, key: str | None = None, size: Literal['small', 'medium', 'large'] | None = None, appearance: Literal['outline', 'filled-darker', 'filled-lighter'] | None = None, block: bool | None = None, autocomplete: Literal['on', 'off'] | None = None, auto_resize: bool | None = None, dirname: str | None = None, disabled: bool | None = None, form: str | None = None, maxlength: float | None = None, minlength: float | None = None, name: str | None = None, placeholder: str | None = None, readonly: bool | None = None, required: bool | None = None, spellcheck: bool | None = None, display_shadow: bool | None = None, resize: Literal['none', 'horizontal', 'vertical', 'both'] | None = None, **props: Any)
 
    Bases: :py:obj:`spaday.component.Component`
 
@@ -680,7 +680,7 @@ Module Contents
    .. py:attribute:: schema
 
 
-.. py:class:: FluentTooltip(*children: spaday.component.Child, key: str | None = None, id: str | None = None, delay: float | None = None, positioning: Literal['block-start span-inline-end', 'block-start', 'block-start span-inline-start', 'block-end span-inline-end', 'block-end', 'block-end span-inline-start', 'inline-start span-block-end', 'inline-start', 'inline-start span-block-start', 'inline-end span-block-end', 'inline-end', 'inline-end span-block-start'] | None = None, anchor: str | None = None, **props: Any)
+.. py:class:: FluentTooltip(*children: spaday.component.Child, key: str | None = None, id: str | None = None, delay: float | None = None, positioning: Literal['above', 'after', 'before', 'above-start', 'above-end', 'below-start', 'below', 'below-end', 'before-top', 'before-bottom', 'after-top', 'after-bottom'] | None = None, anchor: str | None = None, **props: Any)
 
    Bases: :py:obj:`spaday.component.Component`
 

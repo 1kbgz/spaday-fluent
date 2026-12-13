@@ -46,7 +46,7 @@ Manifest, so props, events and slots are checked when you author the tree; enum 
 ## Generic controls
 
 Eleven of the 13 generic controls in `spaday.ui` render as Fluent elements when a page selects this
-package. Fluent Web Components 3.1.3 has no number or date control, so `NumberInput` and `DateInput`
+package. Fluent Web Components 3.2.6 has no number or date control, so `NumberInput` and `DateInput`
 use spaday's marked native fallback. The mapping is exported as `DESIGN`; the shared conformance page
 checks every control, value updates, visible radio labels, validation state, and dialog behavior in a
 browser.

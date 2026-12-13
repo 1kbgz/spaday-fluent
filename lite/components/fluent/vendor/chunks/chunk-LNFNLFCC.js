@@ -1,1 +1,0 @@
-import{b as m}from"./chunk-6RHLPDPW.js";import{b as e}from"./chunk-UAP5367F.js";import{f as r}from"./chunk-HPKOKLSD.js";import{a as t}from"./chunk-LSDCWGYI.js";var p={name:r,registry:t.registry,styles:e,template:m};export{p as a};
