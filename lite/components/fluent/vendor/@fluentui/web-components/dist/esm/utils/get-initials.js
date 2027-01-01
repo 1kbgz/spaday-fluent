@@ -1,1 +1,1 @@
-import{a}from"../../../../../chunks/chunk-C6WDMUP5.js";export{a as getInitials};
+import{a}from"../../../../../chunks/chunk-PBZ3OAGU.js";export{a as getInitials};

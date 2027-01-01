@@ -1,0 +1,1 @@
+function n(o){let e=o.getRootNode();return e instanceof ShadowRoot?e.activeElement:document.activeElement}function r(o,e){let t=o.getRootNode();return t.nodeType===Node.DOCUMENT_NODE||t.nodeType===Node.DOCUMENT_FRAGMENT_NODE?t.getElementById(e):t.ownerDocument?.getElementById(e)??null}export{n as a,r as b};

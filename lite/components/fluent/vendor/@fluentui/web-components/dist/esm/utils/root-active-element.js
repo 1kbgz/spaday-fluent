@@ -1,1 +1,1 @@
-function o(e){let t=e.getRootNode();return t instanceof ShadowRoot?t.activeElement:document.activeElement}export{o as getRootActiveElement};
+import{a,b}from"../../../../../chunks/chunk-INAN5BJM.js";export{b as getElementByIdFromRoot,a as getRootActiveElement};

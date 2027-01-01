@@ -1,0 +1,1 @@
+import{b as p}from"./chunk-YFEU2PD4.js";import{a as o,b as e,c as n}from"./chunk-UI4WAHFZ.js";import{a as t}from"./chunk-JYGIET37.js";var r=class extends p{};var i=o,x=e,B=n,S=`${t.prefix}-compound-button`;export{r as a,i as b,x as c,B as d,S as e};

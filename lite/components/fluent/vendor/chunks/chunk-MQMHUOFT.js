@@ -1,0 +1,1 @@
+import{b as i}from"./chunk-4E5MSWUZ.js";import{a as r}from"./chunk-JYGIET37.js";import{a as t}from"./chunk-NACK6A26.js";var o=class extends t{clickHandler(n){if(!n.defaultPrevented){let e=this.parentElement;i(e,"-drawer")&&e.hide()}return!0}};var f=`${r.prefix}-drawer-body`;export{o as a,f as b};
